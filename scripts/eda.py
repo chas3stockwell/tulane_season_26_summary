@@ -1,5 +1,6 @@
 import pandas as pd, numpy as np
-R='/workspace/tulane-2026-cfb/raw'; O='/workspace/tulane-2026-cfb'
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]; O=str(ROOT); R=str(ROOT/'raw')
 pd.set_option('display.width',250); pd.set_option('display.max_columns',40)
 d=pd.read_parquet(f'{R}/cfbfastR_cfb_pbp_play_by_play_2026.parquet')
 fbs_ids=set(d.loc[d.home_team_division=='fbs','home_team_id'])|set(d.loc[d.away_team_division=='fbs','away_team_id'])

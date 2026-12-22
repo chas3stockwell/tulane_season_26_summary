@@ -1,5 +1,6 @@
-import pandas as pd, numpy as np, re, os
-R='/workspace/tulane-2026-cfb/raw'; O='/workspace/tulane-2026-cfb'
+import pandas as pd, numpy as np, re
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]; O=str(ROOT); R=str(ROOT/'raw')
 TID='2655'
 s=pd.read_parquet(f'{R}/espn_cfb_schedules_cfb_schedule_2026.parquet')
 ts=s[(s.home_id.astype(str)==TID)|(s.away_id.astype(str)==TID)].copy()
@@ -116,4 +117,8 @@ rat['team']=rat.team_id.astype(str).map({v:k for k,v in name2id.items()})
 rat.to_csv(f'{O}/fbs_2026_ratings_adj_epa.csv',index=False)
 tal.to_csv(f'{O}/fbs_2026_team_talent.csv',index=False)
 summ.to_parquet(f'{O}/fbs_2026_team_summaries.parquet',index=False)
+for src,dst in [('cfb_returning_production_cfb_returning_production_2026','fbs_2026_returning_production'),
+                ('cfb_team_portal_cfb_team_portal_2026','fbs_2026_team_portal'),
+                ('espn_cfb_power_index_power_index_2026','fbs_2026_espn_power_index_by_game')]:
+    pd.read_parquet(f'{R}/{src}.parquet').to_csv(f'{O}/{dst}.csv',index=False)
 print('done', len(tp), len(scr))

@@ -1,0 +1,139 @@
+team_id,team,wins,wins_from_25_or_lower,highest_low_wp
+2,Auburn,8,3,0.6243
+5,UAB,6,3,0.4287
+6,South Alabama,7,2,0.594
+8,Arkansas,4,1,0.5678
+9,Arizona State,6,0,0.6243
+12,Arizona,9,4,0.5705
+16,Sacramento State,2,0,0.4888
+21,San Diego State,6,2,0.5133
+23,San José State,5,2,0.6021
+24,Stanford,7,3,0.5221
+25,California,4,2,0.5629
+26,UCLA,10,2,0.5788
+30,USC,9,1,0.5701
+36,Colorado State,3,0,0.5705
+38,Colorado,5,2,0.6243
+41,UConn,7,1,0.5705
+48,Delaware,6,3,0.5644
+52,Florida State,5,2,0.6593
+55,Jacksonville State,10,5,0.5472
+57,Florida,8,3,0.594
+58,South Florida,7,4,0.594
+59,Georgia Tech,3,1,0.511
+61,Georgia,12,0,0.6243
+62,Hawai'i,4,0,0.5412
+66,Iowa State,6,1,0.5643
+68,Boise State,11,4,0.5705
+77,Northwestern,7,1,0.5705
+84,Indiana,11,3,0.594
+87,Notre Dame,11,2,0.6243
+96,Kentucky,8,4,0.5705
+97,Louisville,8,2,0.5135
+98,Western Kentucky,4,1,0.5839
+99,LSU,7,0,0.5878
+103,Boston College,5,2,0.5927
+113,Massachusetts,6,2,0.5704
+120,Maryland,4,3,0.5316
+127,Michigan State,4,1,0.5654
+130,Michigan,6,1,0.421
+135,Minnesota,6,2,0.594
+142,Missouri,7,2,0.5386
+145,Ole Miss,8,0,0.5705
+150,Duke,7,2,0.5304
+151,East Carolina,7,4,0.5209
+152,NC State,5,1,0.5888
+153,North Carolina,6,3,0.5841
+154,Wake Forest,12,4,0.6012
+158,Nebraska,7,1,0.5569
+164,Rutgers,3,2,0.594
+166,New Mexico State,3,1,0.5348
+167,New Mexico,11,2,0.5452
+183,Syracuse,5,4,0.5313
+189,Bowling Green,3,2,0.3354
+193,Miami (OH),8,4,0.6041
+194,Ohio State,8,1,0.6243
+195,Ohio,8,3,0.5623
+197,Oklahoma State,8,3,0.5645
+201,Oklahoma,8,2,0.5905
+202,Tulsa,7,2,0.6041
+204,Oregon State,7,2,0.5891
+213,Penn State,7,2,0.6243
+218,Temple,3,1,0.5592
+221,Pittsburgh,6,1,0.5752
+228,Clemson,8,3,0.5479
+235,Memphis,8,2,0.5596
+238,Vanderbilt,4,1,0.4167
+239,Baylor,6,1,0.5243
+242,Rice,2,1,0.4382
+245,Texas A&M,4,0,0.6243
+248,Houston,9,3,0.5878
+249,North Texas,8,1,0.604
+251,Texas,10,3,0.6194
+252,BYU,10,1,0.6243
+254,Utah,13,4,0.6243
+256,James Madison,9,1,0.6243
+258,Virginia,7,1,0.5862
+259,Virginia Tech,6,2,0.5705
+264,Washington,8,3,0.5704
+265,Washington State,3,0,0.5645
+275,Wisconsin,8,2,0.594
+276,Marshall,7,3,0.4468
+277,West Virginia,5,2,0.5705
+278,Fresno State,6,1,0.5828
+290,Georgia Southern,9,2,0.5602
+295,Old Dominion,3,0,0.5414
+309,Louisiana,9,2,0.6038
+324,Coastal Carolina,4,1,0.5705
+326,Texas State,7,1,0.5278
+328,Utah State,5,1,0.5629
+333,Alabama,9,2,0.5622
+338,Kennesaw State,6,3,0.594
+344,Mississippi State,5,2,0.5351
+349,Army,7,5,0.6238
+356,Illinois,6,2,0.5548
+2005,Air Force,9,1,0.6191
+2006,Akron,2,1,0.5546
+2026,App State,7,4,0.5459
+2032,Arkansas State,5,2,0.5526
+2050,Ball State,3,1,0.4706
+2084,Buffalo,9,4,0.3757
+2116,UCF,6,1,0.5645
+2117,Central Michigan,6,2,0.5704
+2132,Cincinnati,6,2,0.5552
+2199,Eastern Michigan,5,1,0.604
+2226,Florida Atlantic,8,1,0.594
+2229,Florida International,5,0,0.5955
+2247,Georgia State,5,0,0.5645
+2294,Iowa,10,2,0.5705
+2305,Kansas,4,1,0.5713
+2306,Kansas State,4,1,0.5701
+2309,Kent State,3,2,0.504
+2335,Liberty,11,4,0.6041
+2348,Louisiana Tech,9,2,0.6041
+2390,Miami,11,3,0.604
+2393,Middle Tennessee,7,2,0.5696
+2426,Navy,5,3,0.6035
+2429,Charlotte,1,1,0.1224
+2433,UL Monroe,2,2,0.1823
+2439,UNLV,8,3,0.5496
+2440,Nevada,5,0,0.5772
+2449,North Dakota State,10,3,0.604
+2459,Northern Illinois,1,0,0.5885
+2483,Oregon,8,4,0.5705
+2509,Purdue,3,0,0.5544
+2534,Sam Houston,1,0,0.5888
+2567,SMU,7,1,0.5705
+2572,Southern Miss,4,1,0.4809
+2579,South Carolina,6,2,0.5361
+2623,Missouri State,4,1,0.5352
+2628,TCU,5,1,0.57
+2633,Tennessee,10,2,0.5705
+2636,UTSA,11,6,0.5705
+2638,UTEP,1,0,0.4693
+2641,Texas Tech,11,5,0.5391
+2649,Toledo,11,5,0.594
+2653,Troy,4,1,0.5304
+2655,Tulane,6,6,0.2465
+2711,Western Michigan,8,1,0.594
+2751,Wyoming,7,3,0.5705
