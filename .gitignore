@@ -1,0 +1,11 @@
+# Heavy raw SportsDataverse downloads (rebuild inputs only; the notebook does not need them)
+raw/
+
+# Local environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Notebook build scratch
+nb_build/

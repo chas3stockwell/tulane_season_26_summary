@@ -1,1 +1,77 @@
-# tulane_season_26_summary
+# Tulane Green Wave Football: 2026 Season Analysis
+
+A data science look at Tulane's 2026 regular season. Tulane finished **6–6** (4–4 in the American Conference), yet ranked **110th of 138 FBS teams in net EPA per play**. The analysis covers the 12 regular-season games. The New Mexico Bowl vs. Wyoming (Thu Dec 24, 2026, 1:30 PM CT) is not included yet.
+
+**Start here:** [`tulane_2026_football_eda.ipynb`](tulane_2026_football_eda.ipynb). It is already executed, so every table and chart shows up in GitHub's notebook viewer.
+
+## What the notebook covers
+
+| Section | Contents |
+|---|---|
+| 1. Overview & Data Setup | Data inventory, metric definitions, and known data quirks |
+| 2. Season Trajectory | Game-by-game results, score margin vs. net EPA/play (r ≈ 0.90), one-score record, FBS efficiency map |
+| 3. Angle 1: Expected Wins vs. Actual 6–6 | Expected wins from closing spreads, ESPN FPI, net EPA/play and Pythagorean points; Poisson-binomial tail probabilities; win-probability paths and high-leverage WPA; turnover variance |
+| 4. Angle 2: Opponent-Adjusted QB Impact | Kadin Semonza vs. Trace Johnson: play-level EPA regressions and a success logit with opponent defense, down, distance, field position and play-type controls, game-clustered standard errors; opponent-context check; efficiency vs. turnover tradeoff |
+| 5. Angle 3: The Boom-or-Bust Offense | Yards/play vs. success rate, situational splits, pass/rush splits, drive outcomes from ESPN drives, and drive-level models linking early-down success, explosive plays and red-zone trips to points |
+| 6. Angle 4: Defensive Failure Modes | Third-down conversions allowed by distance and play type (logit), explosive plays allowed by down and play type (logit), opponent red-zone volume, opponent-strength checks |
+| 7. Roster Context & Next Modeling Steps | Talent composite, returning production, transfer portal balance, and ideas for follow-up models |
+
+## Key findings
+
+- **Record vs. efficiency:** 6–6, outscored 338–262, 5–7 against the spread, **5–1 in one-score games**, and 5 of 6 losses by 10+ points.
+- **Expected wins:** about 5.2 from the closing spread, 6.0 from FPI, 4.8 from net EPA/play, and 4.2 from Pythagorean points. Six wins is above most of these but within normal variance (about a 40% chance of 6+ wins under the spread model).
+- **QB change:** after adjustment, Trace Johnson was about **+0.23 EPA/play** better than Kadin Semonza (p ≈ 0.08). His success-rate edge is clear (p ≈ 0.002), but his plays had more giveaways.
+- **Offense:** 48th in yards/play (6.04) but 126th in success rate (36.4%), 129th in early-down success, and 119th in red-zone EPA (−0.132). At the drive level, early-down success, explosive plays and red-zone trips each add points.
+- **Defense:** 131st in third-down success allowed (48.1%) and 117th in explosive plays allowed (13.6%). 65% of the explosive plays allowed were runs. Opponents ran 165 red-zone plays against Tulane, compared with 75 for Tulane's offense.
+- **Roster:** 76th in talent composite, 18% returning offensive production, and 20 transfers in vs. 26 out.
+
+## Data
+
+All data comes from the public [SportsDataverse](https://github.com/orgs/sportsdataverse/repositories) release files (cfbfastR play-by-play and ESPN schedules, box scores, drives, betting lines and FPI). No API key is needed. The files were downloaded on Dec 21, 2026.
+
+| File | Description |
+|---|---|
+| `tulane_2026_schedule_results.csv` | Schedule, scores, closing spreads/totals, ATS results |
+| `tulane_2026_play_by_play.parquet` / `.csv` | Every play in Tulane's games (EPA, win probability, success, `passer_resolved`) |
+| `tulane_2026_scrimmage_plays.csv` | Scrimmage plays only |
+| `tulane_2026_drives.csv` | ESPN drive results for both teams |
+| `tulane_2026_team_box.csv`, `tulane_2026_player_box.csv` | ESPN team and player box scores |
+| `tulane_2026_roster.csv` | Tulane roster with class year |
+| `tulane_2026_game_by_game_summary.csv`, `tulane_2026_qb_splits.csv`, `tulane_2026_situational_splits.csv` | Pre-built summaries (the situational table includes FBS baselines) |
+| `tulane_2026_games_adv_team_stats.csv` | ESPN advanced team stats by game |
+| `fbs_2026_efficiency_ranks_fbs_vs_fbs.csv` | FBS-wide efficiency metrics and ranks (138 teams) |
+| `fbs_2026_ratings_adj_epa.csv` | Opponent-adjusted EPA ratings |
+| `fbs_2026_espn_power_index_by_game.csv` | ESPN FPI game projections |
+| `fbs_2026_team_talent.csv`, `fbs_2026_returning_production.csv`, `fbs_2026_team_portal.csv` | Roster context |
+| `fbs_2026_team_summaries.parquet` | ESPN team summaries (extra context) |
+
+### Definitions and data quirks
+
+- **Scrimmage play:** a rush or pass (sacks count as passes). **Success:** the cfbfastR definition. **Explosive:** a run of 10+ yards or a pass of 20+ yards.
+- **Turnovers** come from the ESPN team box scores. The raw play-by-play `turnover` flag also marks turnovers on downs and missed field goals.
+- **Passers** come from `passer_resolved`, because `passer_player_name` is almost always empty.
+- **Drive outcomes** come from the ESPN drives table.
+- **Spread:** `tulane_spread` is from Tulane's point of view (negative means Tulane was favored).
+
+## Running the notebook
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab tulane_2026_football_eda.ipynb
+# or re-execute from the command line:
+jupyter nbconvert --to notebook --execute --inplace tulane_2026_football_eda.ipynb
+```
+
+The notebook uses relative paths and reads the data files in this folder. It also works when launched from the parent folder or from a subfolder.
+
+## Rebuilding the data
+
+The raw SportsDataverse downloads live in `raw/`, which is excluded from the repo because of its size (about 180 MB). To rebuild the processed files, download the 2026 release parquet files into `raw/` and run:
+
+```bash
+python scripts/build.py && python scripts/eda.py && python scripts/eda2.py && python scripts/eda3.py
+```
+
+The notebook only needs `raw/` for one optional step: refitting the spread-to-win-probability scale on all 2026 games. Without `raw/`, it uses the saved calibration (σ = 13.35 points).

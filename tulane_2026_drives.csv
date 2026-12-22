@@ -1,0 +1,279 @@
+drive_id,team_id,result,display_result,short_display_result,description,yards,offensive_plays,is_score,start_period,start_yard_line,start_clock,start_text,end_period,end_yard_line,end_clock,time_elapsed,n_plays,game_id,season,team,is_tulane_offense,week,opponent
+40185820910,2655.0,PUNT,Punt,PUNT,"3 plays, -9 yards, 0:45",-9,3,False,2,75,2:30,TULN 25,2.0,84.0,1:45,0:45,7,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820911,150.0,FG,Field Goal,FG,"9 plays, 43 yards, 1:45",43,9,True,2,52,1:45,TULN 48,2.0,95.0,,1:45,11,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820913,2655.0,FUMBLE,Fumble,FUMBLE,"3 plays, 56 yards, 0:32",56,3,False,3,73,14:56,TULN 27,3.0,17.0,14:24,0:32,4,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820914,150.0,FUMBLE,Fumble,FUMBLE,"5 plays, 41 yards, 1:55",41,5,False,3,17,14:24,DUKE 17,3.0,58.0,12:29,1:55,6,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820915,2655.0,PUNT,Punt,PUNT,"5 plays, 4 yards, 1:10",4,5,False,3,58,12:29,TULN 42,3.0,54.0,11:19,1:10,6,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820916,150.0,PUNT,Punt,PUNT,"3 plays, 18 yards, 1:32",18,3,False,3,12,11:19,DUKE 12,3.0,20.0,9:47,1:32,5,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820917,2655.0,PUNT,Punt,PUNT,"5 plays, 2 yards, 2:51",2,5,False,3,82,9:47,TULN 18,3.0,80.0,6:56,2:51,8,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820918,150.0,DOWNS,Downs,DOWNS,"5 plays, 32 yards, 2:02",32,5,False,3,50,6:56,50,3.0,82.0,4:54,2:02,5,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820919,2655.0,PUNT,Punt,PUNT,"3 plays, -1 yard, 1:52",-1,3,False,3,82,4:54,TULN 18,3.0,83.0,3:02,1:52,5,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+4018582092,150.0,TD,Touchdown,TD,"17 plays, 75 yards, 9:53",75,17,True,1,25,15:00,DUKE 25,1.0,97.0,5:07,9:53,20,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820920,150.0,PUNT,Punt,PUNT,"3 plays, 4 yards, 1:50",4,3,False,3,19,3:02,DUKE 19,3.0,23.0,1:12,1:50,5,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820921,2655.0,FG,Field Goal,FG,"7 plays, 39 yards, 2:35",39,7,True,3,58,1:12,TULN 42,4.0,19.0,13:37,2:35,8,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820923,150.0,TD,Touchdown,TD,"12 plays, 75 yards, 6:53",75,12,True,4,25,13:37,DUKE 25,4.0,97.0,6:44,6:53,14,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820925,2655.0,PUNT,Punt,PUNT,"3 plays, -15 yards, 1:18",-15,3,False,4,75,6:44,TULN 25,4.0,90.0,5:26,1:18,6,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820926,150.0,PUNT,Punt,PUNT,"3 plays, -2 yards, 1:07",-2,3,False,4,37,5:26,DUKE 37,4.0,35.0,4:19,1:07,8,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820927,2655.0,DOWNS,Downs,DOWNS,"6 plays, 32 yards, 2:00",32,6,False,4,96,4:19,TULN 4,4.0,64.0,2:19,2:00,8,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820928,150.0,DOWNS,Downs,DOWNS,"4 plays, -2 yards, 1:08",-2,4,False,4,64,2:19,TULN 36,4.0,62.0,1:11,1:08,8,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40185820929,2655.0,DOWNS,Downs,DOWNS,"5 plays, 14 yards, 0:42",14,5,False,4,62,1:11,TULN 38,4.0,48.0,0:29,0:42,6,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+40185820930,150.0,END OF HALF,End of Half,END OF HALF,"1 play, -1 yard, 0:29",-1,1,False,4,48,0:29,DUKE 48,4.0,47.0,,0:29,2,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+4018582094,2655.0,PUNT,Punt,PUNT,"8 plays, 30 yards, 5:02",30,8,False,1,75,5:07,TULN 25,1.0,45.0,0:05,5:02,12,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+4018582095,150.0,PUNT,Punt,PUNT,"3 plays, 1 yard, 1:32",1,3,False,1,20,0:05,DUKE 20,2.0,21.0,13:33,1:32,5,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+4018582096,2655.0,PUNT,Punt,PUNT,"3 plays, 7 yards, 2:03",7,3,False,2,83,13:33,TULN 17,2.0,76.0,11:30,2:03,5,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+4018582097,150.0,MISSED FG,Missed FG,MISSED FG,"5 plays, 54 yards, 2:12",54,5,False,2,32,11:30,DUKE 32,2.0,86.0,9:18,2:12,5,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+4018582098,2655.0,MISSED FG,Missed FG,MISSED FG,"7 plays, 55 yards, 2:31",55,7,False,2,80,9:18,TULN 20,2.0,25.0,6:47,2:31,8,401858209,2026,Tulane Green Wave,True,1,Duke Blue Devils
+4018582099,150.0,DOWNS,Downs,DOWNS,"9 plays, 50 yards, 4:17",50,9,False,2,25,6:47,DUKE 25,2.0,75.0,2:30,4:17,10,401858209,2026,Duke Blue Devils,False,1,Duke Blue Devils
+40186457510,6.0,DOWNS,Downs,DOWNS,"6 plays, 40 yards, 2:27",40,6,False,2,75,14:57,USA 25,2.0,35.0,12:30,2:27,7,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457511,2655.0,PUNT,Punt,PUNT,"6 plays, 19 yards, 2:49",19,6,False,2,35,12:30,TULN 35,2.0,54.0,9:41,2:49,7,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40186457512,6.0,PUNT,Punt,PUNT,"7 plays, 30 yards, 4:10",30,7,False,2,80,9:41,USA 20,2.0,50.0,5:31,4:10,8,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457513,2655.0,TD,Touchdown,TD,"7 plays, 95 yards, 3:36",95,7,True,2,5,5:31,TULN 5,2.0,100.0,1:55,3:36,8,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40186457515,6.0,END OF HALF,End of Half,END OF HALF,"5 plays, 13 yards, 1:55",13,5,False,2,75,1:55,USA 25,2.0,62.0,,1:55,9,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457517,6.0,TD,Touchdown,TD,"5 plays, 92 yards, 2:41",92,5,True,3,92,14:58,USA 8,3.0,3.0,12:17,2:41,6,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457519,2655.0,PUNT,Punt,PUNT,"3 plays, -8 yards, 2:30",-8,3,False,3,25,12:17,TULN 25,3.0,17.0,9:47,2:30,7,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+4018645752,2655.0,PUNT,Punt,PUNT,"7 plays, 34 yards, 1:57",34,7,False,1,25,15:00,TULN 25,1.0,59.0,13:03,1:57,9,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40186457520,6.0,MISSED FG,Missed FG,MISSED FG,"11 plays, 56 yards, 4:36",56,11,False,3,72,9:47,USA 28,3.0,16.0,5:11,4:36,12,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457521,2655.0,TD,Touchdown,TD,"2 plays, 80 yards, 0:18",80,2,True,3,20,5:11,TULN 20,3.0,100.0,4:53,0:18,2,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40186457523,6.0,TD,Touchdown,TD,"12 plays, 70 yards, 7:58",70,12,True,3,70,4:47,USA 30,4.0,0.0,11:49,7:58,15,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457525,2655.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:15",5,3,False,4,20,11:43,TULN 20,4.0,25.0,10:28,1:15,5,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40186457526,6.0,PUNT,Punt,PUNT,"7 plays, 7 yards, 5:49",7,7,False,4,82,10:28,USA 18,4.0,75.0,4:39,5:49,11,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457527,2655.0,TD,Touchdown,TD,"7 plays, 78 yards, 3:22",78,7,True,4,22,4:39,TULN 22,4.0,100.0,1:17,3:22,8,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40186457529,6.0,DOWNS,Downs,DOWNS,"4 plays, 3 yards, 0:24",3,4,False,4,75,1:17,USA 25,4.0,72.0,0:53,0:24,5,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+4018645753,6.0,FG,Field Goal,FG,"11 plays, 63 yards, 5:00",63,11,True,1,85,13:03,USA 15,1.0,22.0,8:03,5:00,12,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+40186457530,2655.0,DOWNS,Downs,DOWNS,"4 plays, -16 yards, 0:53",-16,4,False,4,72,0:53,USA 28,4.0,56.0,,0:53,9,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+4018645755,2655.0,MISSED FG,Missed FG,MISSED FG,"9 plays, 57 yards, 3:54",57,9,False,1,16,7:57,TULN 16,1.0,68.0,4:03,3:54,11,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+4018645756,6.0,TD,Touchdown,TD,"6 plays, 73 yards, 2:32",73,6,True,1,73,4:03,USA 27,1.0,0.0,1:31,2:32,6,401864575,2026,South Alabama Jaguars,False,2,South Alabama Jaguars
+4018645758,2655.0,TD,Touchdown,TD,"4 plays, 65 yards, 1:34",65,4,True,1,35,1:31,TULN 35,2.0,100.0,14:57,1:34,6,401864575,2026,Tulane Green Wave,True,2,South Alabama Jaguars
+40185679210,2655.0,PUNT,Punt,PUNT,"6 plays, 22 yards, 2:04",22,6,False,2,73,11:20,TULN 27,2.0,51.0,9:16,2:04,8,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+40185679211,2306.0,TD,Touchdown,TD,"8 plays, 85 yards, 4:02",85,8,True,2,15,9:09,KSU 15,2.0,97.0,5:14,4:02,8,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40185679213,2655.0,PUNT,Punt,PUNT,"3 plays, 8 yards, 1:47",8,3,False,2,75,5:14,TULN 25,2.0,67.0,3:27,1:47,5,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+40185679214,2306.0,TD,Touchdown,TD,"3 plays, 73 yards, 0:49",73,3,True,2,27,3:22,KSU 27,2.0,97.0,2:38,0:49,4,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40185679216,2655.0,FG,Field Goal,FG,"12 plays, 35 yards, 2:21",35,12,True,2,75,2:38,TULN 25,2.0,27.0,0:17,2:21,15,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+40185679218,2306.0,END OF HALF,End Of Half,END OF HALF,"1 play, 3 yards, 0:17",3,1,False,2,25,0:17,KSU 25,2.0,28.0,0:17,0:17,3,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+4018567922,2655.0,PUNT,Punt,PUNT,"3 plays, -1 yard, 0:56",-1,3,False,1,75,15:00,TULN 25,1.0,76.0,14:04,0:56,5,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+40185679220,2306.0,TD,Touchdown,TD,"14 plays, 75 yards, 8:15",75,14,True,3,25,15:00,KSU 25,3.0,97.0,6:45,8:15,16,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40185679222,2655.0,FG,Field Goal,FG,"10 plays, 40 yards, 5:18",40,10,True,3,75,6:40,TULN 25,3.0,35.0,1:22,5:18,13,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+40185679224,2306.0,END OF QUARTER,End Of Quarter,END OF QUARTER,"3 plays, 9 yards, 1:29",9,3,False,3,25,1:22,KSU 25,4.0,34.0,14:53,1:29,6,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40185679225,2655.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:48",5,3,False,4,80,14:45,TULN 20,4.0,75.0,13:05,1:48,5,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+40185679226,2306.0,TD,Touchdown,TD,"7 plays, 58 yards, 3:59",58,7,True,4,42,12:52,KSU 42,4.0,97.0,9:06,3:59,7,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40185679228,2655.0,TD,Touchdown,TD,"13 plays, 75 yards, 6:18",75,13,True,4,75,9:06,TULN 25,4.0,3.0,2:48,6:18,16,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+4018567923,2306.0,PUNT,Punt,PUNT,"6 plays, 23 yards, 3:25",23,6,False,1,25,13:53,KSU 25,1.0,48.0,10:39,3:25,7,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40185679230,2306.0,END OF QUARTER,End Of Quarter,END OF QUARTER,"7 plays, 21 yards, 2:47",21,7,False,4,57,2:47,TULN 43,4.0,78.0,0:37,2:47,13,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+4018567924,2655.0,TD,Touchdown,TD,"7 plays, 90 yards, 2:44",90,7,True,1,90,10:30,TULN 10,1.0,3.0,7:55,2:44,7,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+4018567926,2306.0,PUNT,Punt,PUNT,"6 plays, 14 yards, 3:15",14,6,False,1,25,7:55,KSU 25,1.0,39.0,4:40,3:15,10,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+4018567927,2655.0,PUNT,Punt,PUNT,"4 plays, 16 yards, 2:51",16,4,False,1,91,4:34,TULN 9,1.0,75.0,1:49,2:51,6,401856792,2026,Tulane Green Wave,True,3,Kansas State Wildcats
+4018567928,2306.0,FG,Field Goal,FG,"11 plays, 63 yards, 5:22",63,11,True,1,32,1:32,KSU 32,2.0,95.0,11:27,5:22,12,401856792,2026,Kansas State Wildcats,False,3,Kansas State Wildcats
+40186278410,2655.0,PUNT,Punt,PUNT,"3 plays, 2 yards, 1:21",2,3,False,1,14,4:57,TULN 14,1.0,16.0,3:36,1:21,4,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278411,2572.0,PUNT,Punt,PUNT,"7 plays, 35 yards, 3:15",35,7,False,1,71,3:36,USM 29,1.0,36.0,0:21,3:15,8,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278412,2655.0,PUNT,Punt,PUNT,"3 plays, 6 yards, 1:08",6,3,False,1,12,0:21,TULN 12,2.0,18.0,14:13,1:08,5,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278413,2572.0,TD,Touchdown,TD,"4 plays, 61 yards, 1:30",61,4,True,2,61,14:13,USM 39,2.0,0.0,12:43,1:30,4,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278415,2655.0,TD,Touchdown,TD,"6 plays, 75 yards, 2:56",75,6,True,2,25,12:43,TULN 25,2.0,100.0,9:47,2:56,7,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278417,2572.0,TD,Touchdown,TD,"9 plays, 75 yards, 5:03",75,9,True,2,75,9:47,USM 25,2.0,0.0,4:44,5:03,14,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278419,2655.0,PUNT,Punt,PUNT,"4 plays, 34 yards, 1:48",34,4,False,2,18,4:38,TULN 18,2.0,52.0,2:50,1:48,7,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+4018627842,2572.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:30",5,3,False,1,75,15:00,USM 25,1.0,80.0,13:30,1:30,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278420,2572.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:06",5,3,False,2,93,2:50,USM 7,2.0,88.0,1:44,1:06,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278421,2655.0,PUNT,Punt,PUNT,"3 plays, 2 yards, 0:53",2,3,False,2,29,1:44,TULN 29,2.0,31.0,0:51,0:53,4,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278422,2572.0,PUNT,Punt,PUNT,"3 plays, 3 yards, 0:45",3,3,False,2,80,0:51,USM 20,2.0,77.0,0:06,0:45,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278423,2655.0,END OF HALF,End of Half,END OF HALF,"2 plays, -4 yards, 0:06",-4,2,False,2,40,0:06,TULN 40,2.0,36.0,2:02,0:06,5,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278425,2655.0,PUNT,Punt,PUNT,"5 plays, 3 yards, 2:51",3,5,False,3,12,14:52,TULN 12,3.0,15.0,12:01,2:51,7,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278426,2572.0,TD,Touchdown,TD,"4 plays, 69 yards, 1:54",69,4,True,3,69,12:01,USM 31,3.0,0.0,10:07,1:54,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278428,2655.0,DOWNS,Downs,DOWNS,"9 plays, 48 yards, 3:06",48,9,False,3,25,10:07,TULN 25,3.0,73.0,7:01,3:06,10,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278429,2572.0,PUNT,Punt,PUNT,"3 plays, -2 yards, 1:54",-2,3,False,3,73,7:01,USM 27,3.0,75.0,5:07,1:54,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+4018627843,2655.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:02",5,3,False,1,43,13:30,TULN 43,1.0,48.0,12:28,1:02,4,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278430,2655.0,INT,Interception,INT,"12 plays, 68 yards, 5:42",68,12,False,3,23,5:07,TULN 23,4.0,91.0,14:25,5:42,13,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278431,2572.0,PUNT,Punt,PUNT,"4 plays, 16 yards, 2:00",16,4,False,4,80,14:25,USM 20,4.0,64.0,12:25,2:00,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278432,2655.0,FG,Field Goal,FG,"10 plays, 66 yards, 3:50",66,10,True,4,26,12:25,TULN 26,4.0,92.0,8:35,3:50,10,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278434,2572.0,MISSED FG,Missed FG,MISSED FG,"7 plays, 49 yards, 2:51",49,7,False,4,75,8:35,USM 25,4.0,26.0,5:44,2:51,8,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278435,2655.0,TD,Touchdown,TD,"2 plays, 74 yards, 0:18",74,2,True,4,26,5:44,TULN 26,4.0,100.0,5:26,0:18,2,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+40186278437,2572.0,MISSED FG,Missed FG,MISSED FG,"10 plays, 72 yards, 3:41",72,10,False,4,75,5:26,USM 25,4.0,3.0,1:45,3:41,14,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186278438,2655.0,END OF HALF,End of Half,END OF HALF,"7 plays, 21 yards, 1:45",21,7,False,4,20,1:45,TULN 20,4.0,41.0,,1:45,11,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+4018627844,2572.0,PUNT,Punt,PUNT,"3 plays, -2 yards, 1:54",-2,3,False,1,80,12:28,USM 20,1.0,82.0,10:34,1:54,4,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+4018627845,2655.0,TD,Touchdown,TD,"6 plays, 70 yards, 2:19",70,6,True,1,30,10:34,TULN 30,1.0,100.0,8:15,2:19,6,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+4018627847,2572.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:14",5,3,False,1,75,8:15,USM 25,1.0,70.0,7:01,1:14,5,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+4018627848,2655.0,PUNT,Punt,PUNT,"3 plays, 1 yard, 1:23",1,3,False,1,34,7:01,TULN 34,1.0,35.0,5:38,1:23,4,401862784,2026,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+4018627849,2572.0,PUNT,Punt,PUNT,"3 plays, 1 yard, 0:41",1,3,False,1,80,5:38,USM 20,1.0,79.0,4:57,0:41,4,401862784,2026,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+40186279510,349.0,PUNT,Punt,PUNT,"2 plays, 4 yards, 1:39",4,2,False,2,25,4:52,ARMY 25,2.0,29.0,3:13,1:39,5,401862795,2026,Army Black Knights,False,6,Army Black Knights
+40186279511,2655.0,PUNT,Punt,PUNT,"5 plays, 22 yards, 2:06",22,5,False,2,63,3:13,TULN 37,2.0,43.0,1:07,2:06,8,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186279512,349.0,PUNT,Punt,PUNT,"3 plays, 8 yards, 0:43",8,3,False,2,12,1:15,ARMY 12,2.0,17.0,0:24,0:43,6,401862795,2026,Army Black Knights,False,6,Army Black Knights
+40186279513,2655.0,END OF HALF,End Of Half,END OF HALF,"4 plays, 10 yards, 0:24",10,4,False,2,72,0:38,TULN 28,2.0,62.0,0:10,0:24,6,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186279515,2655.0,PUNT,Punt,PUNT,"3 plays, 3 yards, 1:00",3,3,False,3,72,14:54,TULN 28,3.0,69.0,13:54,1:00,5,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186279516,349.0,MISSED FG,Missed FG,MISSED FG,"10 plays, 49 yards, 4:45",49,10,False,3,20,13:54,ARMY 20,3.0,69.0,9:09,4:45,11,401862795,2026,Army Black Knights,False,6,Army Black Knights
+40186279517,2655.0,TD,Touchdown,TD,"12 plays, 68 yards, 5:51",68,12,True,3,68,9:09,TULN 32,3.0,3.0,3:18,5:51,12,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186279519,349.0,FG,Field Goal,FG,"14 plays, 61 yards, 8:57",61,14,True,3,25,3:18,ARMY 25,4.0,86.0,9:21,8:57,17,401862795,2026,Army Black Knights,False,6,Army Black Knights
+4018627952,349.0,PUNT,Punt,PUNT,"3 plays, 6 yards, 2:07",6,3,False,1,25,15:00,ARMY 25,1.0,31.0,12:53,2:07,5,401862795,2026,Army Black Knights,False,6,Army Black Knights
+40186279521,2655.0,TD,Touchdown,TD,"3 plays, 42 yards, 1:26",42,3,True,4,42,9:10,ARMY 42,4.0,3.0,7:44,1:26,4,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186279523,349.0,TD,Touchdown,TD,"2 plays, 65 yards, 0:50",65,2,True,4,35,7:44,ARMY 35,4.0,97.0,6:54,0:50,3,401862795,2026,Army Black Knights,False,6,Army Black Knights
+40186279525,2655.0,DOWNS,Downs,DOWNS,"6 plays, 45 yards, 2:52",45,6,False,4,78,6:47,TULN 22,4.0,33.0,3:55,2:52,7,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186279526,349.0,FG,Field Goal,FG,"12 plays, 59 yards, 3:55",59,12,True,4,33,3:55,ARMY 33,4.0,91.0,0:02,3:55,19,401862795,2026,Army Black Knights,False,6,Army Black Knights
+4018627953,2655.0,INT,Interception,INT,"8 plays, 42 yards, 4:34",42,8,False,1,75,12:53,TULN 25,1.0,26.0,8:19,4:34,8,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+4018627954,349.0,TD,Touchdown,TD,"12 plays, 74 yards, 6:37",74,12,True,1,26,8:19,ARMY 26,1.0,97.0,1:42,6:37,12,401862795,2026,Army Black Knights,False,6,Army Black Knights
+4018627956,2655.0,PUNT,Punt,PUNT,"3 plays, 6 yards, 1:33",6,3,False,1,75,1:42,TULN 25,1.0,69.0,0:09,1:33,5,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+4018627957,349.0,DOWNS,Downs,DOWNS,"10 plays, 27 yards, 6:01",27,10,False,1,18,0:09,ARMY 18,2.0,45.0,9:08,6:01,12,401862795,2026,Army Black Knights,False,6,Army Black Knights
+4018627958,2655.0,FG,Field Goal,FG,"9 plays, 42 yards, 4:16",42,9,True,2,45,9:08,ARMY 45,2.0,3.0,4:52,4:16,9,401862795,2026,Tulane Green Wave,True,6,Army Black Knights
+40186280111,235.0,TD,Touchdown,TD,"2 plays, 75 yards, 0:40",75,2,True,2,75,14:48,MEM 25,2.0,3.0,14:08,0:40,3,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280113,235.0,FUMBLE,Fumble,FUMBLE,"2 plays, 3 yards, 0:20",3,2,False,2,25,14:06,TULN 25,2.0,22.0,13:55,0:20,3,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280114,2655.0,PUNT,Punt,PUNT,"3 plays, 0 yards, 2:40",0,3,False,2,22,13:40,TULN 22,2.0,22.0,11:06,2:40,5,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280115,235.0,PUNT,Punt,PUNT,"3 plays, 9 yards, 1:55",9,3,False,2,94,10:57,MEM 6,2.0,85.0,9:11,1:55,5,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280116,2655.0,FG,Field Goal,FG,"6 plays, 22 yards, 2:29",22,6,True,2,56,9:11,MEM 44,2.0,78.0,6:42,2:29,9,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280118,235.0,FUMBLE,Fumble,FUMBLE,"4 plays, 25 yards, 1:16",25,4,False,2,75,6:42,MEM 25,2.0,50.0,5:26,1:16,5,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280119,2655.0,TD,Touchdown,TD,"3 plays, 50 yards, 1:08",50,3,True,2,50,5:05,50,2.0,97.0,4:18,1:08,3,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+4018628012,2655.0,PUNT,Punt,PUNT,"3 plays, 6 yards, 1:55",6,3,False,1,25,15:00,TULN 25,1.0,31.0,13:05,1:55,5,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280121,235.0,PUNT,Punt,PUNT,"3 plays, -14 yards, 1:32",-14,3,False,2,75,4:18,MEM 25,2.0,89.0,2:46,1:32,5,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280122,2655.0,FG,Field Goal,FG,"6 plays, 34 yards, 1:46",34,6,True,2,55,2:39,MEM 45,2.0,89.0,1:00,1:46,7,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280124,235.0,PUNT,Punt,PUNT,"3 plays, -3 yards, 0:29",-3,3,False,2,75,1:00,MEM 25,2.0,78.0,0:31,0:29,7,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280125,2655.0,INT,Interception,INT,"2 plays, 5 yards, 0:21",5,2,False,2,47,0:21,TULN 47,2.0,32.0,0:10,0:21,3,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280126,235.0,INT TD,Interception Touchdown,INT TD,"2 plays, 0 yards, 0:10",0,2,True,2,32,0:06,TULN 32,2.0,97.0,0:05,0:10,3,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280128,235.0,DOWNS,Downs,DOWNS,"12 plays, 72 yards, 6:26",72,12,False,3,75,15:00,MEM 25,3.0,3.0,8:34,6:26,13,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280129,2655.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 1:55",5,3,False,3,3,8:16,TULN 3,3.0,8.0,6:39,1:55,4,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+4018628013,235.0,FG,Field Goal,FG,"5 plays, 44 yards, 2:45",44,5,True,1,70,12:46,MEM 30,1.0,26.0,10:20,2:45,5,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280130,235.0,INT,Interception,INT,"6 plays, 31 yards, 2:30",31,6,False,3,46,6:32,TULN 46,3.0,19.0,4:09,2:30,6,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280131,2655.0,MISSED FG,Missed FG,MISSED FG,"13 plays, 52 yards, 7:09",52,13,False,3,19,4:03,TULN 19,4.0,71.0,12:00,7:09,15,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280132,235.0,DOWNS,Downs,DOWNS,"9 plays, 59 yards, 3:06",59,9,False,4,71,11:50,MEM 29,4.0,11.0,8:54,3:06,9,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280133,2655.0,PUNT,Punt,PUNT,"3 plays, -2 yards, 1:47",-2,3,False,4,12,8:48,TULN 12,4.0,10.0,7:07,1:47,6,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280134,235.0,TD,Touchdown,TD,"13 plays, 78 yards, 3:33",78,13,True,4,78,6:52,MEM 22,4.0,3.0,3:34,3:33,14,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280136,2655.0,TD,Touchdown,TD,"7 plays, 75 yards, 1:59",75,7,True,4,25,3:33,TULN 25,4.0,52.0,1:34,1:59,14,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186280138,235.0,INT,Interception,INT,"8 plays, 57 yards, 1:00",57,8,False,4,75,1:34,MEM 25,4.0,0.0,0:34,1:00,9,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+40186280139,2655.0,END OF GAME,End Of Game,END OF GAME,"1 play, -1 yard, 0:34",-1,1,False,4,20,0:31,TULN 20,4.0,19.0,0:31,0:34,2,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+4018628015,2655.0,PUNT,Punt,PUNT,"3 plays, 3 yards, 1:27",3,3,False,1,25,10:20,TULN 25,1.0,28.0,8:53,1:27,6,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+4018628016,235.0,FUMBLE,Fumble,FUMBLE,"5 plays, 15 yards, 1:36",15,5,False,1,69,8:44,MEM 31,1.0,54.0,7:17,1:36,5,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+4018628017,2655.0,PUNT,Punt,PUNT,"3 plays, 6 yards, 0:57",6,3,False,1,54,7:12,MEM 46,1.0,58.0,6:20,0:57,5,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+4018628018,235.0,MISSED FG,Missed FG,MISSED FG,"6 plays, 62 yards, 1:54",62,6,False,1,98,6:12,MEM 2,1.0,36.0,4:26,1:54,7,401862801,2026,Memphis Tigers,False,7,Memphis Tigers
+4018628019,2655.0,FG,Field Goal,FG,"8 plays, 27 yards, 4:38",27,8,True,1,36,4:18,TULN 36,2.0,63.0,14:48,4:38,10,401862801,2026,Tulane Green Wave,True,7,Memphis Tigers
+40186281111,2655.0,FUMBLE,Fumble,FUMBLE,"7 plays, 75 yards, 3:03",75,7,False,1,25,0:13,TULN 25,2.0,100.0,12:10,3:03,9,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281112,2636.0,PUNT,Punt,PUNT,"3 plays, 8 yards, 1:15",8,3,False,2,80,12:03,UTSA 20,2.0,72.0,10:55,1:15,4,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281113,2655.0,FUMBLE,Fumble,FUMBLE,"4 plays, 3 yards, 1:56",3,4,False,2,43,10:55,TULN 43,2.0,46.0,8:59,1:56,4,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281114,2636.0,TD,Touchdown,TD,"8 plays, 46 yards, 4:36",46,8,True,2,46,8:57,TULN 46,2.0,3.0,4:23,4:36,9,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281116,2655.0,FG,Field Goal,FG,"9 plays, 51 yards, 2:44",51,9,True,2,29,4:22,TULN 29,2.0,80.0,1:38,2:44,14,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281118,2636.0,INT,Interception,INT,"3 plays, 29 yards, 0:34",29,3,False,2,75,1:38,UTSA 25,2.0,31.0,1:04,0:34,4,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281119,2655.0,FG,Field Goal,FG,"7 plays, 54 yards, 1:04",54,7,True,2,31,0:59,TULN 31,2.0,85.0,0:02,1:04,12,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+4018628112,2636.0,INT TD,Interception Touchdown,INT TD,"1 play, 0 yards, 0:05",0,1,True,1,0,15:00,TULN 0,1.0,97.0,14:59,0:05,2,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281121,2655.0,PUNT,Punt,PUNT,"4 plays, 15 yards, 2:11",15,4,False,3,25,15:00,TULN 25,3.0,40.0,12:49,2:11,8,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281122,2636.0,TD,Touchdown,TD,"7 plays, 72 yards, 3:15",72,7,True,3,72,12:42,UTSA 28,3.0,3.0,9:34,3:15,7,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281124,2655.0,PUNT,Punt,PUNT,"3 plays, -10 yards, 0:58",-10,3,False,3,25,9:34,TULN 25,3.0,15.0,8:36,0:58,5,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281125,2636.0,TD,Touchdown,TD,"13 plays, 63 yards, 5:55",63,13,True,3,63,8:36,UTSA 37,3.0,3.0,2:41,5:55,16,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281127,2655.0,INT,Interception,INT,"7 plays, 29 yards, 2:15",29,7,False,3,25,2:41,TULN 25,3.0,83.0,0:26,2:15,8,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281128,2636.0,PUNT,Punt,PUNT,"5 plays, 16 yards, 3:13",16,5,False,3,83,0:25,UTSA 17,4.0,67.0,12:13,3:13,8,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281129,2636.0,FUMBLE,Fumble,FUMBLE,"4 plays, 14 yards, 2:34",14,4,False,4,17,12:13,TULN 17,4.0,3.0,9:39,2:34,4,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281130,2655.0,TD,Touchdown,TD,"5 plays, 97 yards, 2:02",97,5,True,4,3,9:35,TULN 3,4.0,97.0,7:37,2:02,5,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281132,2636.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 2:20",5,3,False,4,75,7:37,UTSA 25,4.0,70.0,5:17,2:20,5,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281133,2655.0,INT,Interception,INT,"5 plays, 2 yards, 1:36",2,5,False,4,28,5:04,TULN 28,4.0,59.0,3:41,1:36,5,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281134,2636.0,TD,Touchdown,TD,"4 plays, 41 yards, 1:41",41,4,True,4,41,3:06,TULN 41,4.0,3.0,2:00,1:41,6,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281136,2655.0,DOWNS,Downs,DOWNS,"4 plays, -3 yards, 0:59",-3,4,False,4,25,2:00,TULN 25,4.0,22.0,1:01,0:59,5,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+40186281137,2636.0,END OF GAME,End of Game,END OF GAME,"2 plays, -2 yards, 1:01",-2,2,False,4,22,1:01,TULN 22,4.0,24.0,,1:01,3,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+4018628114,2636.0,PUNT,Punt,PUNT,"3 plays, 2 yards, 1:43",2,3,False,1,75,14:55,UTSA 25,1.0,73.0,13:12,1:43,5,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+4018628115,2655.0,PUNT,Punt,PUNT,"3 plays, 5 yards, 0:53",5,3,False,1,21,13:08,TULN 21,1.0,26.0,12:19,0:53,4,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+4018628116,2636.0,TD,Touchdown,TD,"8 plays, 56 yards, 4:19",56,8,True,1,56,12:12,UTSA 44,1.0,3.0,8:00,4:19,8,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+4018628118,2655.0,FUMBLE,Fumble,FUMBLE,"10 plays, 31 yards, 4:59",31,10,False,1,25,8:00,TULN 25,1.0,73.0,3:01,4:59,11,401862811,2026,Tulane Green Wave,True,8,UTSA Roadrunners
+4018628119,2636.0,TD,Touchdown,TD,"6 plays, 56 yards, 2:48",56,6,True,1,56,2:50,UTSA 44,1.0,3.0,0:13,2:48,6,401862811,2026,UTSA Roadrunners,False,8,UTSA Roadrunners
+40186281311,2429.0,TD,Touchdown,TD,"1 play, 95 yards, 0:00",95,1,True,2,0,8:26,CLT 0,2.0,0.0,8:26,0:00,1,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281312,2429.0,TD,Touchdown,TD,"8 plays, 75 yards, 4:25",75,8,True,2,25,8:26,CLT 25,2.0,97.0,4:01,4:25,11,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281314,2655.0,PUNT,Punt,PUNT,"5 plays, 15 yards, 2:09",15,5,False,2,88,3:54,TULN 12,2.0,73.0,1:45,2:09,10,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281315,2429.0,TD,Touchdown,TD,"8 plays, 80 yards, 0:56",80,8,True,2,20,1:40,CLT 20,2.0,97.0,0:49,0:56,8,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281317,2655.0,MISSED FG,Missed FG,MISSED FG,"7 plays, 51 yards, 0:49",51,7,False,2,75,0:49,TULN 25,2.0,24.0,0:03,0:49,13,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281319,2655.0,PUNT,Punt,PUNT,"3 plays, 7 yards, 1:27",7,3,False,3,75,15:00,TULN 25,3.0,68.0,13:33,1:27,5,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+4018628132,2429.0,PUNT,Punt,PUNT,"7 plays, 33 yards, 3:34",33,7,False,1,25,15:00,CLT 25,1.0,58.0,11:26,3:34,10,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281320,2429.0,PUNT,Punt,PUNT,"9 plays, 33 yards, 4:43",33,9,False,3,13,13:26,CLT 13,3.0,46.0,8:50,4:43,10,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281321,2655.0,TD,Touchdown,TD,"7 plays, 80 yards, 3:32",80,7,True,3,80,8:44,TULN 20,3.0,3.0,5:18,3:32,7,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281323,2429.0,MISSED FG,Missed FG,MISSED FG,"8 plays, 60 yards, 4:19",60,8,False,3,25,5:19,CLT 25,3.0,67.0,1:00,4:19,11,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281324,2655.0,PUNT,Punt,PUNT,"3 plays, 7 yards, 1:18",7,3,False,3,85,15:00,TULN 15,4.0,78.0,14:42,1:18,5,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281325,2429.0,TD,Touchdown,TD,"8 plays, 53 yards, 3:50",53,8,True,4,47,14:25,CLT 47,4.0,97.0,10:52,3:50,8,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281327,2655.0,FG,Field Goal,FG,"9 plays, 66 yards, 4:23",66,9,True,4,75,10:52,TULN 25,4.0,9.0,6:29,4:23,10,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281329,2429.0,DOWNS,Downs,DOWNS,"9 plays, 36 yards, 4:37",36,9,False,4,25,6:29,CLT 25,4.0,58.0,1:52,4:37,15,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+4018628133,2655.0,TD,Touchdown,TD,"15 plays, 92 yards, 6:12",92,15,True,1,92,11:19,TULN 8,1.0,3.0,5:14,6:12,15,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281330,2655.0,TD,Touchdown,TD,"8 plays, 61 yards, 1:42",61,8,True,4,61,1:31,TULN 39,4.0,3.0,0:10,1:42,8,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281332,2429.0,END OF HALF,End of Half,END OF HALF,"1 play, 0 yards, 0:00",0,1,False,4,0,0:07,CLT 0,4.0,54.0,0:01,0:00,2,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186281333,2655.0,TD,Touchdown,TD,"6 plays, 25 yards",25,6,True,5,25,,CLT 25,5.0,3.0,,0:00,10,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+40186281334,2429.0,DOWNS,Downs,DOWNS,"7 plays, 22 yards",22,7,False,5,75,,TULN 25,5.0,97.0,,0:00,9,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+4018628135,2429.0,PUNT,Punt,PUNT,"6 plays, 7 yards, 3:16",7,6,False,1,25,5:14,CLT 25,1.0,32.0,1:58,3:16,9,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+4018628136,2655.0,INT,Interception,INT,"9 plays, 48 yards, 4:10",48,9,False,1,69,1:48,TULN 31,2.0,30.0,12:48,4:10,10,401862813,2026,Tulane Green Wave,True,9,Charlotte 49ers
+4018628137,2429.0,TD,Touchdown,TD,"6 plays, 70 yards, 2:36",70,6,True,2,30,12:40,CLT 30,2.0,92.0,10:12,2:36,7,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+4018628139,2429.0,FG,Field Goal,FG,"4 plays, 0 yards, 1:22",0,4,True,2,70,10:01,TULN 30,2.0,70.0,8:39,1:22,6,401862813,2026,Charlotte 49ers,False,9,Charlotte 49ers
+40186282210,202.0,TD,Touchdown,TD,"10 plays, 68 yards, 4:20",68,10,True,2,68,9:34,TLSA 32,2.0,3.0,5:27,4:20,10,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282212,2655.0,INT,Interception,INT,"1 play, 0 yards, 0:15",0,1,False,2,0,5:27,TULN 0,2.0,69.0,5:12,0:15,2,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282213,202.0,TD,Touchdown,TD,"3 plays, 46 yards, 0:58",46,3,True,2,46,4:58,TULN 46,2.0,3.0,4:14,0:58,4,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282215,2655.0,PUNT,Punt,PUNT,"3 plays, 3 yards, 1:19",3,3,False,2,25,4:14,TULN 25,2.0,28.0,2:55,1:19,6,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282216,202.0,TD,Touchdown,TD,"8 plays, 63 yards, 2:02",63,8,True,2,63,2:42,TLSA 37,2.0,1.0,0:53,2:02,12,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282218,2655.0,END OF HALF,End Of Half,END OF HALF,"2 plays, -4 yards, 0:44",-4,2,False,2,36,0:44,TULN 36,2.0,32.0,0:22,0:44,4,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+4018628222,202.0,TD,Touchdown,TD,"11 plays, 75 yards, 5:14",75,11,True,1,75,15:00,TLSA 25,1.0,3.0,9:46,5:14,12,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282220,2655.0,PUNT,Punt,PUNT,"3 plays, -7 yards, 1:54",-7,3,False,3,25,15:00,TULN 25,3.0,18.0,13:06,1:54,5,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282221,202.0,TD,Touchdown,TD,"6 plays, 65 yards, 2:44",65,6,True,3,65,13:06,TLSA 35,3.0,3.0,10:22,2:44,7,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282223,2655.0,PUNT,Punt,PUNT,"5 plays, 10 yards, 1:40",10,5,False,3,35,10:12,TULN 35,3.0,45.0,8:32,1:40,7,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282224,202.0,TD,Touchdown,TD,"11 plays, 84 yards, 4:22",84,11,True,3,84,8:25,TLSA 16,3.0,3.0,4:10,4:22,11,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282226,2655.0,FG,Field Goal,FG,"14 plays, 55 yards, 6:02",55,14,True,3,25,4:10,TULN 25,4.0,80.0,13:08,6:02,17,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282228,202.0,TD,Touchdown,TD,"3 plays, 53 yards, 1:13",53,3,True,4,53,13:06,TLSA 47,4.0,3.0,11:53,1:13,4,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282230,2655.0,DOWNS,Downs,DOWNS,"6 plays, 19 yards, 1:49",19,6,False,4,34,11:46,TULN 34,4.0,53.0,9:57,1:49,7,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282231,202.0,PUNT,Punt,PUNT,"3 plays, 4 yards, 1:31",4,3,False,4,53,9:50,TLSA 47,4.0,49.0,8:26,1:31,4,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282232,2655.0,INT,Interception,INT,"5 plays, 20 yards, 2:12",20,5,False,4,15,8:13,TULN 15,4.0,39.0,6:14,2:12,5,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282233,202.0,TD,Touchdown,TD,"6 plays, 39 yards, 3:06",39,6,True,4,39,6:08,TULN 39,4.0,3.0,3:08,3:06,6,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+40186282235,2655.0,TD,Touchdown,TD,"11 plays, 73 yards, 3:01",73,11,True,4,27,3:02,TULN 27,4.0,97.0,0:01,3:01,13,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282237,202.0,END OF HALF,End of Half,END OF HALF,"1 play, -1 yard, 0:01",-1,1,False,4,0,0:01,TULN 0,4.0,76.0,0:01,0:01,3,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+4018628224,2655.0,DOWNS,Downs,DOWNS,"11 plays, 40 yards, 5:17",40,11,False,1,23,9:39,TULN 23,1.0,68.0,4:22,5:17,12,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+4018628225,202.0,PUNT,Punt,PUNT,"5 plays, 14 yards, 2:39",14,5,False,1,63,4:16,TLSA 37,1.0,49.0,1:43,2:39,7,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+4018628226,2655.0,PUNT,Punt,PUNT,"3 plays, -7 yards, 1:42",-7,3,False,1,40,1:33,TULN 40,1.0,33.0,0:01,1:42,4,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+4018628227,202.0,FG,Field Goal,FG,"10 plays, 52 yards, 4:13",52,10,True,1,60,0:01,TLSA 40,2.0,8.0,10:48,4:13,12,401862822,2026,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+4018628229,2655.0,PUNT,Punt,PUNT,"2 plays, -3 yards, 1:01",-3,2,False,2,25,10:48,TULN 25,2.0,22.0,9:47,1:01,5,401862822,2026,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+40186282810,242.0,PUNT,Punt,PUNT,"5 plays, 14 yards, 3:33",14,5,False,2,25,6:27,RICE 25,2.0,39.0,2:54,3:33,7,401862828,2026,Rice Owls,False,11,Rice Owls
+40186282811,2655.0,INT TD,Interception Touchdown,INT TD,"10 plays, 42 yards, 2:23",42,10,True,2,76,2:44,TULN 24,2.0,38.0,0:31,2:23,12,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282813,2655.0,END OF HALF,End Of Half,END OF HALF,"6 plays, 21 yards, 0:31",21,6,False,2,75,0:31,TULN 25,2.0,4.0,0:03,0:31,10,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282815,2655.0,DOWNS,Downs,DOWNS,"6 plays, 60 yards, 2:12",60,6,False,3,75,15:00,TULN 25,3.0,15.0,12:48,2:12,8,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282816,242.0,PUNT,Punt,PUNT,"5 plays, 14 yards, 3:16",14,5,False,3,15,12:39,RICE 15,3.0,29.0,9:32,3:16,6,401862828,2026,Rice Owls,False,11,Rice Owls
+40186282817,2655.0,TD,Touchdown,TD,"13 plays, 61 yards, 6:24",61,13,True,3,61,9:18,TULN 39,3.0,3.0,3:08,6:24,13,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282819,242.0,PUNT,Punt,PUNT,"3 plays, 3 yards, 2:09",3,3,False,3,25,3:08,RICE 25,3.0,28.0,1:07,2:09,5,401862828,2026,Rice Owls,False,11,Rice Owls
+4018628282,242.0,FG,Field Goal,FG,"11 plays, 66 yards, 5:38",66,11,True,1,25,15:00,RICE 25,1.0,91.0,9:22,5:38,12,401862828,2026,Rice Owls,False,11,Rice Owls
+40186282820,2655.0,PUNT,Punt,PUNT,"7 plays, 15 yards, 2:37",15,7,False,3,73,0:46,TULN 27,4.0,58.0,13:22,2:37,11,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282821,242.0,FUMBLE,Fumble,FUMBLE,"5 plays, 21 yards, 2:27",21,5,False,4,13,13:14,RICE 13,4.0,34.0,10:55,2:27,5,401862828,2026,Rice Owls,False,11,Rice Owls
+40186282822,2655.0,TD,Touchdown,TD,"3 plays, 34 yards, 1:05",34,3,True,4,34,10:43,RICE 34,4.0,3.0,9:50,1:05,3,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282824,242.0,DOWNS,Downs,DOWNS,"14 plays, 55 yards, 7:13",55,14,False,4,25,9:50,RICE 25,4.0,80.0,2:37,7:13,16,401862828,2026,Rice Owls,False,11,Rice Owls
+40186282825,2655.0,PUNT,Punt,PUNT,"3 plays, 1 yard, 1:34",1,3,False,4,80,2:22,TULN 20,4.0,79.0,1:03,1:34,8,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186282826,242.0,END OF QUARTER,End Of Quarter,END OF QUARTER,"8 plays, 8 yards, 1:03",8,8,False,4,28,0:58,RICE 28,4.0,36.0,0:05,1:03,9,401862828,2026,Rice Owls,False,11,Rice Owls
+4018628284,2655.0,FG,Field Goal,FG,"15 plays, 58 yards, 6:31",58,15,True,1,75,9:22,TULN 25,1.0,17.0,2:51,6:31,16,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+4018628286,242.0,TD,Touchdown,TD,"15 plays, 75 yards, 6:32",75,15,True,1,25,2:51,RICE 25,2.0,97.0,11:19,6:32,18,401862828,2026,Rice Owls,False,11,Rice Owls
+4018628288,2655.0,FG,Field Goal,FG,"12 plays, 51 yards, 4:52",51,12,True,2,75,11:19,TULN 25,2.0,24.0,6:27,4:52,13,401862828,2026,Tulane Green Wave,True,11,Rice Owls
+40186283510,249.0,INT,Interception,INT,"1 play, 0 yards, 0:07",0,1,False,1,0,0:27,TULN 0,1.0,65.0,0:20,0:07,2,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283511,2655.0,MISSED FG,Missed FG,MISSED FG,"4 plays, 6 yards, 1:50",6,4,False,1,65,0:18,UNT 35,2.0,71.0,13:30,1:50,5,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283512,249.0,DOWNS,Downs,DOWNS,"8 plays, 35 yards, 3:54",35,8,False,2,71,13:23,UNT 29,2.0,36.0,9:36,3:54,8,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283513,2655.0,TD,Touchdown,TD,"6 plays, 64 yards, 3:14",64,6,True,2,36,9:29,TULN 36,2.0,97.0,6:22,3:14,6,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283515,249.0,PUNT,Punt,PUNT,"3 plays, 3 yards, 1:39",3,3,False,2,75,6:22,UNT 25,2.0,72.0,4:43,1:39,6,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283516,2655.0,INT,Interception,INT,"8 plays, 33 yards, 3:03",33,8,False,2,50,4:34,50,2.0,73.0,1:40,3:03,10,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283517,249.0,PUNT,Punt,PUNT,"6 plays, 40 yards, 1:35",40,6,False,2,73,1:40,UNT 27,2.0,33.0,0:05,1:35,9,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283518,2655.0,END OF HALF,End Of Half,END OF HALF,"1 play, -1 yard, 0:05",-1,1,False,2,0,0:06,TULN 0,2.0,5.0,0:06,0:05,2,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+4018628352,2655.0,PUNT,Punt,PUNT,"6 plays, 14 yards, 3:20",14,6,False,1,25,15:00,TULN 25,1.0,39.0,11:40,3:20,8,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283520,249.0,FG,Field Goal,FG,"12 plays, 70 yards, 4:43",70,12,True,3,75,15:00,UNT 25,3.0,5.0,10:17,4:43,13,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283522,2655.0,PUNT,Punt,PUNT,"3 plays, 7 yards, 1:14",7,3,False,3,25,10:17,TULN 25,3.0,32.0,9:03,1:14,5,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283523,249.0,PUNT,Punt,PUNT,"3 plays, 8 yards, 2:16",8,3,False,3,73,8:56,UNT 27,3.0,65.0,6:47,2:16,5,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283524,2655.0,PUNT,Punt,PUNT,"5 plays, 26 yards, 2:42",26,5,False,3,20,6:35,TULN 20,3.0,46.0,4:05,2:42,6,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283525,249.0,,,,"3 plays, 9 yards, 1:23",9,3,False,3,95,,UNT 5,,,,1:23,3,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283526,2655.0,FUMBLE,Fumble,FUMBLE,"1 play, 17 yards, 0:08",17,1,False,3,0,1:50,TULN 0,3.0,89.0,1:50,0:08,1,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283527,249.0,TD,Touchdown,TD,"16 plays, 89 yards, 9:02",89,16,True,3,89,1:38,UNT 11,4.0,3.0,7:48,9:02,18,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283529,2655.0,TD,Touchdown,TD,"2 plays, 30 yards, 0:45",30,2,True,4,70,7:37,UNT 30,4.0,97.0,6:52,0:45,3,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+4018628353,249.0,TD,Touchdown,TD,"12 plays, 92 yards, 5:20",92,12,True,1,92,11:27,UNT 8,1.0,3.0,6:20,5:20,12,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283531,249.0,PUNT,Punt,PUNT,"5 plays, 29 yards, 3:05",29,5,False,4,75,6:52,UNT 25,4.0,46.0,3:47,3:05,7,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+40186283532,2655.0,TD,Touchdown,TD,"4 plays, 87 yards, 1:34",87,4,True,4,13,3:37,TULN 13,4.0,97.0,2:13,1:34,4,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283534,249.0,END OF QUARTER,End Of Quarter,END OF QUARTER,"11 plays, 44 yards, 2:13",44,11,False,4,75,2:13,UNT 25,4.0,0.0,0:04,2:13,19,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+4018628355,2655.0,DOWNS,Downs,DOWNS,"7 plays, 30 yards, 2:59",30,7,False,1,25,6:20,TULN 25,1.0,55.0,3:21,2:59,8,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+4018628356,249.0,TD,Touchdown,TD,"3 plays, 55 yards, 1:26",55,3,True,1,55,3:21,UNT 45,1.0,3.0,1:55,1:26,4,401862835,2026,North Texas Mean Green,False,12,North Texas Mean Green
+4018628358,2655.0,TD,Touchdown,TD,"4 plays, 75 yards, 1:28",75,4,True,1,25,1:55,TULN 25,1.0,97.0,0:27,1:28,6,401862835,2026,Tulane Green Wave,True,12,North Texas Mean Green
+40186283911,2655.0,TD,Touchdown,TD,"4 plays, 88 yards, 1:13",88,4,True,1,88,1:18,TULN 12,1.0,0.0,0:05,1:13,5,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283913,58.0,PUNT,Punt,PUNT,"8 plays, 13 yards, 2:31",13,8,False,1,25,0:05,USF 25,2.0,38.0,12:34,2:31,12,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283914,2655.0,PUNT,Punt,PUNT,"3 plays, -14 yards, 1:30",-14,3,False,2,81,12:34,TULN 19,2.0,95.0,11:04,1:30,4,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283915,2655.0,FG,Field Goal,FG,"10 plays, 38 yards, 5:07",38,10,True,2,59,11:04,TULN 41,2.0,21.0,5:57,5:07,11,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283917,58.0,TD,Touchdown,TD,"11 plays, 75 yards, 4:24",75,11,True,2,25,5:57,USF 25,2.0,100.0,1:33,4:24,14,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283919,2655.0,TD,Touchdown,TD,"8 plays, 65 yards, 1:11",65,8,True,2,65,1:29,TULN 35,2.0,0.0,0:18,1:11,11,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+4018628392,2655.0,INT,Interception,INT,"4 plays, 31 yards, 1:17",31,4,False,1,71,14:54,TULN 29,1.0,40.0,13:37,1:17,5,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283921,58.0,END OF HALF,End of Half,END OF HALF,"1 play, -1 yard, 0:18",-1,1,False,2,25,0:18,USF 25,2.0,24.0,,0:18,3,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283923,58.0,DOWNS,Downs,DOWNS,"7 plays, 22 yards, 2:51",22,7,False,3,25,15:00,USF 25,3.0,47.0,12:09,2:51,8,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283924,2655.0,TD,Touchdown,TD,"9 plays, 47 yards, 5:17",47,9,True,3,47,12:09,USF 47,3.0,0.0,6:52,5:17,10,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283926,58.0,TD,Touchdown,TD,"11 plays, 74 yards, 5:15",74,11,True,3,26,6:46,USF 26,3.0,100.0,1:31,5:15,12,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283928,2655.0,PUNT,Punt,PUNT,"6 plays, -2 yards, 2:18",-2,6,False,3,86,1:23,TULN 14,4.0,88.0,14:05,2:18,10,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283929,58.0,PUNT,Punt,PUNT,"3 plays, 2 yards, 1:36",2,3,False,4,58,14:05,TULN 42,4.0,60.0,12:29,1:36,4,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+4018628393,58.0,FG,Field Goal,FG,"9 plays, 29 yards, 3:56",29,9,True,1,61,13:37,TULN 39,1.0,90.0,9:41,3:56,9,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283930,2655.0,MISSED FG,Missed FG,MISSED FG,"6 plays, 70 yards, 2:26",70,6,False,4,90,12:29,TULN 10,4.0,20.0,10:03,2:26,6,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283931,58.0,FG,Field Goal,FG,"11 plays, 77 yards, 5:55",77,11,True,4,20,10:03,USF 20,4.0,97.0,4:08,5:55,11,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+40186283933,2655.0,INT TD,Interception Touchdown,INT TD,"9 plays, 18 yards, 2:25",18,9,True,4,75,4:08,TULN 25,4.0,57.0,1:43,2:25,12,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283935,2655.0,MISSED FG,Missed FG,MISSED FG,"5 plays, 39 yards, 1:04",39,5,False,4,75,1:43,TULN 25,4.0,36.0,0:39,1:04,6,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+40186283936,58.0,END OF GAME,End of Game,END OF GAME,"1 play, -7 yards, 0:39",-7,1,False,4,36,0:39,USF 36,4.0,29.0,,0:39,3,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+4018628395,2655.0,PUNT,Punt,PUNT,"3 plays, 1 yard, 0:50",1,3,False,1,75,9:41,TULN 25,1.0,74.0,8:51,0:50,5,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+4018628396,58.0,PUNT,Punt,PUNT,"3 plays, 1 yard, 0:53",1,3,False,1,23,8:51,USF 23,1.0,24.0,7:58,0:53,4,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+4018628397,2655.0,MISSED FG,Missed FG,MISSED FG,"4 plays, 6 yards, 1:57",6,4,False,1,41,7:58,USF 41,1.0,35.0,6:01,1:57,4,401862839,2026,Tulane Green Wave,True,13,South Florida Bulls
+4018628398,58.0,PUNT,Punt,PUNT,"5 plays, 5 yards, 2:32",5,5,False,1,35,6:01,USF 35,1.0,40.0,3:29,2:32,6,401862839,2026,South Florida Bulls,False,13,South Florida Bulls
+4018628399,58.0,TD,Touchdown,TD,"4 plays, 11 yards, 2:08",11,4,True,1,89,3:29,TULN 11,1.0,100.0,1:21,2:08,5,401862839,2026,South Florida Bulls,False,13,South Florida Bulls

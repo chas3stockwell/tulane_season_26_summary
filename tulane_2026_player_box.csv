@@ -1,0 +1,1022 @@
+completions/passingAttempts,passingYards,yardsPerPassAttempt,passingTouchdowns,interceptions,category,athlete_id,athlete_name,jersey,team_id,rushingAttempts,rushingYards,yardsPerRushAttempt,rushingTouchdowns,longRushing,receptions,receivingYards,yardsPerReception,receivingTouchdowns,longReception,fumbles,fumblesLost,fumblesRecovered,totalTackles,soloTackles,sacks,tacklesForLoss,passesDefended,hurries,defensiveTouchdowns,interceptionYards,interceptionTouchdowns,kickReturns,kickReturnYards,yardsPerKickReturn,longKickReturn,kickReturnTouchdowns,fieldGoalsMade/fieldGoalAttempts,fieldGoalPct,longFieldGoalMade,extraPointsMade/extraPointAttempts,totalKickingPoints,punts,puntYards,grossAvgPuntYards,touchbacks,puntsInside20,longPunt,puntReturns,puntReturnYards,yardsPerPuntReturn,longPuntReturn,puntReturnTouchdowns,game_id,season,adjQBR,team,is_tulane,week,opponent
+,,,,,defensive,5257397,Andrew Pellicciotta,35,150,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5215542,Bradley Gompers,24,150,,,,,,,,,,,,,,4,2,1,1,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5141404,Bryce Davis,12,150,,,,,,,,,,,,,,6,4,2,3,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5125153,Che Ojarikre,9,150,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5086842,DaShawn Stone,8,150,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5085514,Dakota Quinonez,99,150,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,4923041,David Anderson,44,150,,,,,,,,,,,,,,1,0,0,0.5,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,4602921,Dylan Flowers,0,150,,,,,,,,,,,,,,3,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5214935,Elliott Schaper,31,150,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5208949,Julius Columbus,55,150,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,4923294,Kendall Johnson,42,150,,,,,,,,,,,,,,2,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5078552,Kevin O'Connor,15,150,,,,,,,,,,,,,,1,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5146896,Kobe Smith,18,150,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5225215,Kyon Loud,1,150,,,,,,,,,,,,,,2,0,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5077267,Luke Mergott,34,150,,,,,,,,,,,,,,6,3,0,0,0,2,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,4707209,Nick Morris Jr.,7,150,,,,,,,,,,,,,,6,3,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5079752,Owen Wafle,91,150,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5082164,Patrick Smith-Young,2,150,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5127043,Preston Watson,95,150,,,,,,,,,,,,,,4,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,4954450,Semaj Turner,43,150,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5150581,Tony Boggs,46,150,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5146906,Tyshon Reed,10,150,,,,,,,,,,,,,,2,1,0,0.5,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5197251,Will Felder Jr.,30,150,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,fumbles,5164332,Nate Sheppard,20,150,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,fumbles,4707209,Nick Morris Jr.,7,150,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,fumbles,4694149,Walker Eget,2,150,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,kicking,5218791,Cosme Salas,39,150,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/2,50.0,22,2/2,5,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+0/1,0,0.0,0,0,passing,-5849, Team,,150,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,--,Duke Blue Devils,False,1,Duke Blue Devils
+0/1,0,0.0,0,0,passing,5185699,Dan Mahan,10,150,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,--,Duke Blue Devils,False,1,Duke Blue Devils
+13/26,131,5.0,0,0,passing,4694149,Walker Eget,2,150,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,11.2,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,puntReturns,5257397,Andrew Pellicciotta,35,150,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,5,1.3,9,0,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,punting,5193566,Kade Reynoldson,41,150,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,217,54.3,0,2,62,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,receiving,4873588,CJ Campbell Jr.,0,150,,,,,,3,22,7.3,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,receiving,3949586,Jake Taylor,15,150,,,,,,1,5,5.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,receiving,5079610,Jayden Moore,8,150,,,,,,1,11,11.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,receiving,4869728,Jeremiah Hasley,85,150,,,,,,2,36,18.0,0,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,receiving,4879192,Jonah Burton,6,150,,,,,,3,38,12.7,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,receiving,5164332,Nate Sheppard,20,150,,,,,,3,19,6.3,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,rushing,-5849, Team,,150,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,rushing,4873588,CJ Campbell Jr.,0,150,10,25,2.5,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,rushing,5185699,Dan Mahan,10,150,2,8,4.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,rushing,5164332,Nate Sheppard,20,150,35,227,6.5,2,47,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,rushing,4694149,Walker Eget,2,150,1,-9,-9.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Duke Blue Devils,False,1,Duke Blue Devils
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,4,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5075531,Chris Rodgers,4,2655,,,,,,,,,,,,,,8,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,0,0,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,9,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5125849,Dorion Jackson,26,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,1,0,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,8,2,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,9,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,5,1,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,2,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,4,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4912184,Kameron Hamilton,,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,11,7,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,3,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,4,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,4837391,Maurice Turner,0,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,5,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,fumbles,5150834,Destyn Hill,2,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,fumbles,5091817,Dickson Agu,2,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,1,24,24.0,24,0,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,kicking,5162686,Jackson Courville,96,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/2,50.0,37,0/0,3,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+11/21,140,6.7,0,0,passing,5091890,Kadin Semonza,3,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,26.3,Tulane Green Wave,True,1,Duke Blue Devils
+6/9,64,7.1,0,0,passing,4870518,Zeon Chriss-Gremillion,9,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,22.7,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,puntReturns,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,12,6.0,13,0,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,315,45.0,1,2,53,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,4,16,4.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,2,28,14.0,0,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,5294301,Cash Semonza,37,2655,,,,,,1,11,11.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,5,67,13.4,0,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,1,-3,-3.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,1,5,5.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,1,44,44.0,0,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,1,8,8.0,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,1,28,28.0,0,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,3,3,1.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,8,31,3.9,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,rushing,5091890,Kadin Semonza,3,2655,6,-10,-1.7,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,rushing,4837391,Maurice Turner,0,2655,4,15,3.8,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,rushing,4870518,Zeon Chriss-Gremillion,9,2655,5,15,3.0,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401858209,2026,,Tulane Green Wave,True,1,Duke Blue Devils
+,,,,,defensive,5097969,Cole Blaylock,14,6,,,,,,,,,,,,,,7,6,0,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,4840124,D.J. Moore,1,6,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,4871084,Dallas Young,8,6,,,,,,,,,,,,,,6,5,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5077268,Jaylen Moson,12,6,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5084551,Jayvon Henderson,2,6,,,,,,,,,,,,,,1,1,0,0,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5160232,Jordan Williams,48,6,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5295070,Keenan Phillips,3,6,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5084222,Mase Lewis,18,6,,,,,,,,,,,,,,5,3,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5148775,Parker Shattuck,11,6,,,,,,,,,,,,,,4,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5078047,Stephen Johnson,56,6,,,,,,,,,,,,,,3,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,4870769,Tre'Mon Henry,25,6,,,,,,,,,,,,,,3,3,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5146853,Tyler Carter,41,6,,,,,,,,,,,,,,2,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5290934,Xavious Anderson Jr.,26,6,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,fumbles,5295070,Keenan Phillips,3,6,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,kickReturns,5295070,Keenan Phillips,3,6,,,,,,,,,,,,,,,,,,,,,,,2,26,13.0,27,0,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,kicking,5185701,Davis Little,35,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/2,50.0,40,3/3,6,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+22/32,296,9.3,2,0,passing,4869553,Bishop Davenport,4,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,79.8,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,punting,5160230,Aleksi Pulkkinen,40,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,98,49.0,0,1,53,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5075529,Anthony Eager,1,6,,,,,,2,64,32.0,1,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5156183,Brendan Jenkins,12,6,,,,,,9,119,13.2,1,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5295064,Jeremiah Jones-Thomas,2,6,,,,,,2,33,16.5,0,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5295070,Keenan Phillips,3,6,,,,,,1,0,0.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5151368,Micah Woods,6,6,,,,,,2,25,12.5,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5124334,PJ Martin,0,6,,,,,,4,32,8.0,0,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5220195,Rod Gibbs,9,6,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,receiving,5079412,Trae'von Dunbar,21,6,,,,,,1,17,17.0,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,rushing,4869553,Bishop Davenport,4,6,9,50,5.6,0,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,rushing,5295070,Keenan Phillips,3,6,12,44,3.7,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,rushing,5124334,PJ Martin,0,6,15,73,4.9,1,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,rushing,5079412,Trae'von Dunbar,21,6,4,15,3.8,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,South Alabama Jaguars,False,2,South Alabama Jaguars
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,5,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5079365,Armani Cargo,14,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,2,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5075531,Chris Rodgers,4,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,14,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5125849,Dorion Jackson,26,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,3,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,3,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,8,4,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5210048,Josh Sims,6,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,4912184,Kameron Hamilton,70,2655,,,,,,,,,,,,,,4,0,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,10,6,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,8,4,0,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,4,1,0.5,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,fumbles,5091890,Kadin Semonza,3,2655,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,2,26,13.0,13,0,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,kicking,5162686,Jackson Courville,96,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,0/1,0.0,0,4/4,4,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+14/22,212,9.6,1,0,passing,5091890,Kadin Semonza,3,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,30.9,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,184,46.0,1,2,57,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,1,21,21.0,0,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,1,14,14.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,5294301,Cash Semonza,84,2655,,,,,,1,36,36.0,0,36,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,2,2,1.0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,4,91,22.8,1,61,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,3,40,13.3,0,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,receiving,4432774,Ty Thompson,13,2655,,,,,,2,8,4.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,rushing,-7689, Team,,2655,3,-11,-3.7,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,rushing,5141431,DJ Dugar,21,2655,1,0,0.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,11,214,19.5,1,80,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,6,8,1.3,2,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,rushing,5091890,Kadin Semonza,3,2655,5,3,0.6,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,rushing,4837391,Maurice Turner,0,2655,3,-2,-0.7,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401864575,2026,,Tulane Green Wave,True,2,South Alabama Jaguars
+,,,,,defensive,5245108,Darien Whitaker Jr.,6,2306,,,,,,,,,,,,,,3,2,1.5,1.5,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5384689,Eli Jackson,88,2306,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5265481,Elijah Hill,56,2306,,,,,,,,,,,,,,1,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,4685511,Gabe Powers,35,2306,,,,,,,,,,,,,,4,3,0,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5193653,Jayden Bryant,40,2306,,,,,,,,,,,,,,4,1,2,2,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5215552,JoJo Scott,21,2306,,,,,,,,,,,,,,2,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5154323,Kaleb Patterson,7,2306,,,,,,,,,,,,,,2,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5075706,Kamari Burns,15,2306,,,,,,,,,,,,,,2,1,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5086452,Koy Beasley,0,2306,,,,,,,,,,,,,,5,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5195735,Logan Bartley,10,2306,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,4808997,Mekhi Mason,4,2306,,,,,,,,,,,,,,4,4,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5151087,Rex Van Wyhe,28,2306,,,,,,,,,,,,,,5,3,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5209749,Sawyer Schilke,26,2306,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5104035,Travis Bates,39,2306,,,,,,,,,,,,,,0,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5079426,Wendell Gregory,1,2306,,,,,,,,,,,,,,4,2,0.5,3,0,2,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,4923257,Wesley Fair,18,2306,,,,,,,,,,,,,,8,4,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5189028,Zashon Rich,25,2306,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,kickReturns,4923257,Wesley Fair,18,2306,,,,,,,,,,,,,,,,,,,,,,,1,2,2.0,2,0,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,kicking,5294439,Luis Rodriguez,43,2306,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,23,4/4,7,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+21/28,227,8.1,0,0,passing,4870857,Avery Johnson,2,2306,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,94.2,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,puntReturns,4894839,Brandon White,8,2306,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,0,0.0,0,0,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,punting,5092224,Simon McClannan,8,2306,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,160,53.3,1,2,66,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,receiving,4894839,Brandon White,8,2306,,,,,,1,4,4.0,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,receiving,4804882,Garrett Oakley,86,2306,,,,,,4,27,6.8,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,receiving,5078225,Jaron Tibbs,12,2306,,,,,,9,114,12.7,0,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,receiving,5164346,Linkon Cure,0,2306,,,,,,3,23,7.7,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,receiving,5125335,Rodney Fields Jr.,20,2306,,,,,,1,0,0.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,receiving,4920187,Will Anciaux,80,2306,,,,,,3,59,19.7,0,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,rushing,-6297, Team,,2306,3,-6,-2.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,rushing,4870857,Avery Johnson,2,2306,12,152,12.7,2,66,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,rushing,4894839,Brandon White,8,2306,1,11,11.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,rushing,5193496,Jay Harris,9,2306,2,2,1.0,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,rushing,5078916,Joe Jackson,4,2306,9,24,2.7,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,rushing,5125335,Rodney Fields Jr.,20,2306,10,18,1.8,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Kansas State Wildcats,False,3,Kansas State Wildcats
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,5,5,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5079365,Armani Cargo,14,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,6,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5125849,Dorion Jackson,26,2655,,,,,,,,,,,,,,3,3,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,4918433,Jean Claude Joseph III,44,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,4912184,Kameron Hamilton,70,2655,,,,,,,,,,,,,,2,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,8,8,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5085391,LJ Green,22,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,4,4,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,fumbles,4837391,Maurice Turner,0,2655,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,2,42,21.0,27,0,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,2/2,100.0,58,0/0,6,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,kicking,5162686,Jackson Courville,96,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,0/0,0.0,0,2/2,2,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+13/26,165,6.3,1,0,passing,5091890,Kadin Semonza,3,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,62.8,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,203,40.6,0,1,51,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,1,22,22.0,0,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,3,40,13.3,0,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,5294301,Cash Semonza,84,2655,,,,,,1,9,9.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,1,11,11.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,3,5,1.7,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,2,31,15.5,1,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,1,41,41.0,0,41,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,receiving,4920188,Vance Bolyard,80,2655,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,rushing,5141431,DJ Dugar,21,2655,2,1,0.5,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,4,-2,-0.5,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,10,59,5.9,0,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,rushing,5091890,Kadin Semonza,3,2655,10,-27,-2.7,1,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,rushing,4837391,Maurice Turner,0,2655,7,64,9.1,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401856792,2026,,Tulane Green Wave,True,3,Kansas State Wildcats
+,,,,,defensive,5229547,A'mari Wilson,11,2572,,,,,,,,,,,,,,4,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,4878440,Avery Sledge,33,2572,,,,,,,,,,,,,,3,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5394622,Cam'ron Hoyte,99,2572,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,4868341,Champ Lewis,1,2572,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5223122,Hiroshi Carr,23,2572,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5226942,JR Stegall,90,2572,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5220369,Jameer Lewis,9,2572,,,,,,,,,,,,,,5,3,1.5,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5079707,Jeffery Rush Jr.,15,2572,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,4685294,Jyaire Brown,3,2572,,,,,,,,,,,,,,3,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5394594,Kameron Cyprien,7,2572,,,,,,,,,,,,,,6,2,0.5,0.5,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5081081,Kobi Albert,22,2572,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5225751,Landon Sylvie,25,2572,,,,,,,,,,,,,,7,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5156111,MaLik Caswell,18,2572,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5212939,Malakai Murphy,19,2572,,,,,,,,,,,,,,3,3,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5163074,Mathis Haygood,13,2572,,,,,,,,,,,,,,6,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5159277,Michael Robinson III,24,2572,,,,,,,,,,,,,,10,8,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5083800,Nasim Cairo,5,2572,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5230722,Ramon Pernas,17,2572,,,,,,,,,,,,,,2,2,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5394592,Tyler Lassiter,2,2572,,,,,,,,,,,,,,3,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5394604,Wesley Edison,35,2572,,,,,,,,,,,,,,8,6,0,0.5,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,1,interceptions,5225751,Landon Sylvie,25,2572,,,,,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,kicking,5254183,Creighton Wilbanks,40,2572,,,,,,,,,,,,,,,,,,,,,,,,,,,,0/2,0.0,0,3/3,3,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+1/1,27,27.0,0,0,passing,5394591,Eelijah Singleton,0,2572,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,--,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+18/29,243,8.4,3,0,passing,4833635,Landry Lyddy,18,2572,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,54.2,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,puntReturns,5153318,AJ Little,8,2572,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,1,0.5,2,0,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,punting,5394605,Dusty Zimmer,36,2572,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,377,41.9,0,1,56,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,5153318,AJ Little,8,2572,,,,,,4,75,18.8,0,41,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,4869802,Davis Dalton,11,2572,,,,,,3,75,25.0,1,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,5156440,Jamarice Wilder,6,2572,,,,,,2,6,3.0,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,4685510,Kaden Saunders,7,2572,,,,,,2,17,8.5,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,5151526,MJ Johnson,3,2572,,,,,,2,17,8.5,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,5218891,Mario Sanders,1,2572,,,,,,4,69,17.3,2,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,5161233,Preston Kilgore,81,2572,,,,,,1,5,5.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,receiving,5394596,Steven Robinson,14,2572,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,rushing,5156440,Jamarice Wilder,6,2572,10,60,6.0,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,rushing,4833635,Landry Lyddy,18,2572,8,-2,-0.3,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,rushing,5394596,Steven Robinson,14,2572,16,73,4.6,0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Southern Miss Golden Eagles,False,4,Southern Miss Golden Eagles
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,2,1,0,1,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,4,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,2,0,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,5,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,3,2,1,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,5,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,7,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,0,0,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,4875464,Justin Agu,22,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,4912184,Kameron Hamilton,70,2655,,,,,,,,,,,,,,4,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,9,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5085391,LJ Green,22,2655,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,1,1,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,5,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,3,1,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,4,1,0,0,0,2,0,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,fumbles,5091890,Kadin Semonza,3,2655,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,kickReturns,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,,,,,,,,,,,,,2,25,12.5,13,0,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,26,3/3,6,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+12/24,129,5.4,1,1,passing,5091890,Kadin Semonza,3,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,2.4,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+2/5,35,7.0,0,0,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,7.2,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,puntReturns,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,2,0.7,1,0,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,380,54.3,3,1,69,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,5,85,17.0,1,47,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,1,3,3.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,2,31,15.5,0,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,3,11,3.7,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,2,28,14.0,0,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,rushing,-7689, Team,,2655,2,-4,-2.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,rushing,5219709,Dagan Bruno,14,2655,1,9,9.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,9,23,2.6,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,19,70,3.7,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,rushing,5091890,Kadin Semonza,3,2655,5,-17,-3.4,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,rushing,4837391,Maurice Turner,0,2655,12,200,16.7,2,74,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862784,2026,,Tulane Green Wave,True,4,Southern Miss Golden Eagles
+,,,,,defensive,5293710,Bryson Banks,48,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219412,Caleb Williams,13,349,,,,,,,,,,,,,,3,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5150319,Christopher Williams,32,349,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219409,Cole Searight,10,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5296924,Deion Miller,1,349,,,,,,,,,,,,,,4,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5150369,Dillon Stowers,96,349,,,,,,,,,,,,,,3,0,0,0,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219421,Elijah Walton,42,349,,,,,,,,,,,,,,6,2,0,0.5,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5150374,Jack Bousum,99,349,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5293691,Jaquavious Moss,19,349,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219469,Javon Smith,94,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,4923279,Jaxon Hammond,17,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5082128,Jaydan Mayes,7,349,,,,,,,,,,,,,,4,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5293686,Jaylen Jones,8,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5293682,Julian Porter,2,349,,,,,,,,,,,,,,2,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5150364,Kody Harris-Miller,52,349,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219443,Nick Buchys,56,349,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5150339,Noah Nixon,47,349,,,,,,,,,,,,,,2,1,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5203608,Phillip Goodrich,5,349,,,,,,,,,,,,,,2,2,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219407,Rob Houston,9,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5219456,Sean Donovan,91,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5150298,Stephen Nnadozie,3,349,,,,,,,,,,,,,,8,1,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5293698,Stroman Bridges,25,349,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5293700,Victor Afolabi,34,349,,,,,,,,,,,,,,1,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5293689,Zane Tallman,15,349,,,,,,,,,,,,,,5,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,1,interceptions,5219412,Caleb Williams,13,349,,,,,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,kicking,5219470,Dawson Jones,95,349,,,,,,,,,,,,,,,,,,,,,,,,,,,,2/3,67.0,31,2/2,8,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+3/6,19,3.2,0,0,passing,5150297,Cale Hellums,3,349,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,76.5,Army Black Knights,False,6,Army Black Knights
+,,,,,puntReturns,5150311,Lloyd Benson III,23,349,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,3,3.0,3,0,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,punting,5150302,James Wagenseller,46,349,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,155,51.7,0,0,59,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,receiving,5293698,Stroman Bridges,25,349,,,,,,1,0,0.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,receiving,5150373,Tobi Olawole,11,349,,,,,,1,8,8.0,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,receiving,5082118,Zach Mundell,1,349,,,,,,1,11,11.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5293684,Bryson Luter,6,349,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5150297,Cale Hellums,3,349,38,223,5.9,2,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5150326,Carson Smith,34,349,11,43,3.9,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5150329,Jake Rendina,33,349,3,11,3.7,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5150302,James Wagenseller,46,349,1,9,9.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5150316,Samari Howard,27,349,2,11,5.5,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5293698,Stroman Bridges,25,349,1,3,3.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,rushing,5082118,Zach Mundell,1,349,2,30,15.0,0,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Army Black Knights,False,6,Army Black Knights
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,3,2,0,0,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,4429446,Armondous Cooley,92,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5278403,Cayden Dees,58,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,7,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,12,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,5,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5093012,Gerrod Henderson,10,2655,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,8,7,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,2,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,4875464,Justin Agu,22,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,4912184,Kameron Hamilton,70,2655,,,,,,,,,,,,,,4,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,7,5,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,8,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5222148,Nikolas Alston,97,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,kickReturns,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,,,,,,,,,,1,5,5.0,5,0,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,2,82,41.0,58,0,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,21,2/2,5,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+14/26,158,6.1,1,1,passing,5091890,Kadin Semonza,3,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,18.7,Tulane Green Wave,True,6,Army Black Knights
+,,,,,puntReturns,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,25,12.5,25,0,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,132,44.0,0,2,52,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,2,26,13.0,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,2,21,10.5,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,2,21,10.5,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,5,54,10.8,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,2,37,18.5,1,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,rushing,5141431,DJ Dugar,21,2655,6,31,5.2,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,rushing,5148838,Jamauri McClure,25,2655,5,25,5.0,0,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,2,5,2.5,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,8,67,8.4,0,41,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,rushing,5091890,Kadin Semonza,3,2655,5,-6,-1.2,1,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862795,2026,,Tulane Green Wave,True,6,Army Black Knights
+,,,,,defensive,4870718,Ahmere Foster,5,235,,,,,,,,,,,,,,5,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5156253,Anthony Richard Jr.,8,235,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5223981,Beni Mwamba,12,235,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,4917485,Chauncey Logan Jr.,2,235,,,,,,,,,,,,,,3,1,0,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5295900,Dylan King,6,235,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5075591,Dylan Smith,3,235,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5146968,Elijah Kinsler,15,235,,,,,,,,,,,,,,3,2,0,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5083052,Ellis Ellis Jr.,1,235,,,,,,,,,,,,,,4,3,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5163078,Ian Foster,0,235,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,4685575,J'Mond Tapp,14,235,,,,,,,,,,,,,,4,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5382928,JJ Clayton,25,235,,,,,,,,,,,,,,3,1,0,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,4431341,Jabari Ishmael,93,235,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5231305,Jaylen Lewis,26,235,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,4915621,Joseph Head Jr.,4,235,,,,,,,,,,,,,,5,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,4685455,KJ Miles,56,235,,,,,,,,,,,,,,2,0,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5291004,Kadan Spratling,34,235,,,,,,,,,,,,,,3,1,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5152786,Mike Montgomery,9,235,,,,,,,,,,,,,,10,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,4710779,Skyler Grant,75,235,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5155452,Taylor Burton,90,235,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5209942,Zach Ruffin,22,235,,,,,,,,,,,,,,2,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,fumbles,-6589, Team,,235,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,fumbles,4605477,Alante Brown,17,235,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,fumbles,5231305,Jaylen Lewis,26,235,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,fumbles,4922983,Manny Covey,28,235,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,fumbles,5165807,Marcus Stokes,2,235,,,,,,,,,,,3,2,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,1,interceptions,4870718,Ahmere Foster,5,235,,,,,,,,,,,,,,,,,,,,,37,0,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,kicking,5265058,Philippe Laforge,80,235,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/2,50.0,44,2/2,5,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+20/37,306,8.3,2,3,passing,5165807,Marcus Stokes,2,235,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,10.9,Memphis Tigers,False,7,Memphis Tigers
+,,,,,puntReturns,4605477,Alante Brown,17,235,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,-8,-8.0,0,0,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,punting,5168859,Harrison Tuck,30,235,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,97,32.3,0,0,37,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,receiving,5229953,Aidan O'Callaghan,14,235,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,receiving,5220352,Hunter Tipton,0,235,,,,,,3,13,4.3,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,receiving,5222671,Jaylin Carter,6,235,,,,,,3,15,5.0,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,receiving,5294438,Jemyri Davis,13,235,,,,,,4,89,22.3,1,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,receiving,5264658,Jermane Hayes,11,235,,,,,,2,32,16.0,0,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,receiving,5079354,Stonka Burnside,5,235,,,,,,7,151,21.6,1,76,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,rushing,4698727,Dallan Hayden,7,235,2,12,6.0,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,rushing,5222671,Jaylin Carter,6,235,23,135,5.9,0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,rushing,4922983,Manny Covey,28,235,4,17,4.3,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,rushing,5165807,Marcus Stokes,2,235,15,18,1.2,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Memphis Tigers,False,7,Memphis Tigers
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,8,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,7,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,10,6,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,4,4,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,2,1,1,1,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,2,2,0,0,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,3,2,2,2,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5218820,Johnnie Daniels,6,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,1,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5210048,Josh Sims,6,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,3,3,0,1,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,9,8,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,7,6,1,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5193661,Shaun Nicholas,0,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,1,1,0,0,1,0,1,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,4,4,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,fumbles,5219723,DJ Cicero,89,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,fumbles,5218820,Johnnie Daniels,6,2655,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,fumbles,5294295,Josh Lewis,99,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,fumbles,5121987,Kevin Adams III,7,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,fumbles,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,2,interceptions,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,,,,,,,,14,0,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,1,interceptions,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,76,1,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,kickReturns,5219723,DJ Cicero,89,2655,,,,,,,,,,,,,,,,,,,,,,,1,0,0.0,0,0,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,3/4,75.0,56,2/2,11,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+1/1,10,10.0,0,0,passing,5219709,Dagan Bruno,14,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,--,Tulane Green Wave,True,7,Memphis Tigers
+11/21,165,7.9,1,1,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,29.9,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,puntReturns,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,3,3.0,3,0,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,288,48.0,0,2,72,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,3,41,13.7,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,1,9,9.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,receiving,5203726,Cameron Roberts,87,2655,,,,,,1,18,18.0,0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,4,62,15.5,1,38,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,2,28,14.0,0,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,1,17,17.0,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,-7689, Team,,2655,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,5219709,Dagan Bruno,14,2655,3,14,4.7,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,5148838,Jamauri McClure,25,2655,6,18,3.0,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,4,13,3.3,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,7,55,7.9,1,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,4837391,Maurice Turner,0,2655,11,38,3.5,0,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,rushing,5291713,Trace Johnson,11,2655,6,13,2.2,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862801,2026,,Tulane Green Wave,True,7,Memphis Tigers
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,4,3,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,8,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,6,5,1,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,4,2,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,2,2,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,2,0,0,0.5,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,2,1,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5210048,Josh Sims,6,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,5,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,3,3,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,8,6,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5085391,LJ Green,22,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,5,3,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,1,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,fumbles,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,fumbles,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,fumbles,5218820,Johnnie Daniels,6,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,fumbles,5291713,Trace Johnson,11,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,fumbles,5079501,Zycarl Lewis Jr.,1,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,2,interceptions,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,,,,,,,,28,1,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,kickReturns,5219723,DJ Cicero,89,2655,,,,,,,,,,,,,,,,,,,,,,,1,0,0.0,0,0,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,2/2,100.0,38,1/1,7,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+24/44,265,6.0,0,2,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,35.0,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,puntReturns,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,-4,-1.3,5,0,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,puntReturns,5219711,Seth Gale,28,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,0,0.0,0,0,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,125,41.7,0,0,48,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,2,17,8.5,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,3,30,10.0,0,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5203726,Cameron Roberts,87,2655,,,,,,2,22,11.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,1,3,3.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,5,54,10.8,0,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,2,62,31.0,0,56,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,1,14,14.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5218820,Johnnie Daniels,6,2655,,,,,,1,1,1.0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,4,46,11.5,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,4920188,Vance Bolyard,80,2655,,,,,,1,4,4.0,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,2,12,6.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,rushing,5148838,Jamauri McClure,25,2655,4,2,0.5,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,2,7,3.5,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,8,104,13.0,1,81,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,rushing,5291713,Trace Johnson,11,2655,7,-35,-5.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,rushing,5079501,Zycarl Lewis Jr.,1,2655,1,-11,-11.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,Tulane Green Wave,True,8,UTSA Roadrunners
+,,,,,defensive,5084802,AJ Wilson,84,2636,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5297116,Ahamad Chapman,18,2636,,,,,,,,,,,,,,6,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5394625,Asaad Chapman,17,2636,,,,,,,,,,,,,,3,2,0,0.5,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5093958,Brandon Tucker,23,2636,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4905591,Bryce Grays,26,2636,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5236921,Cameron Upshaw Jr.,11,2636,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4966288,Collins Acheampong,44,2636,,,,,,,,,,,,,,0,0,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5083590,Darion White,44,2636,,,,,,,,,,,,,,5,4,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4870400,Drenon Fite III,95,2636,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4871057,Dylan Spencer,31,2636,,,,,,,,,,,,,,1,1,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5079594,Eddy Smith,94,2636,,,,,,,,,,,,,,1,1,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5197133,Elijah Baldwin,32,2636,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5191600,Elijah Newell,22,2636,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4910729,Jakevian Rodgers,27,2636,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4870628,Jameian Buxton,98,2636,,,,,,,,,,,,,,4,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5078070,James Walley Jr.,34,2636,,,,,,,,,,,,,,2,1,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5086109,Jeremiah Bailey,0,2636,,,,,,,,,,,,,,1,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5124002,Joel Rogers,14,2636,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5394650,Jusiah Sampleton,91,2636,,,,,,,,,,,,,,1,1,0,0,0,2,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4702801,Owen Pewee,2,2636,,,,,,,,,,,,,,5,5,3,3,1,3,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5084909,RJ Lester Jr.,13,2636,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4916987,TJ West,19,2636,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5394630,Xavier Walton,29,2636,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,4912258,Zach Morris,20,2636,,,,,,,,,,,,,,4,4,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,fumbles,4918111,A'Marion Peterson,28,2636,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,fumbles,4702821,Camron Cooper,1,2636,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,fumbles,5191600,Elijah Newell,22,2636,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,fumbles,5084909,RJ Lester Jr.,13,2636,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,fumbles,4912258,Zach Morris,20,2636,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,1,interceptions,5079615,Willie Nelson III,24,2636,,,,,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,1,interceptions,4912258,Zach Morris,20,2636,,,,,,,,,,,,,,,,,,,,,18,0,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,kicking,5160464,Michael Petro,92,2636,,,,,,,,,,,,,,,,,,,,,,,,,,,,0/0,0.0,0,6/6,6,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+16/23,173,7.5,0,2,passing,4775136,Owen McCown,2,2636,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,63.2,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,puntReturns,5296013,Mark Wiepert,18,2636,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,0,0.0,0,0,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,punting,5223166,Caile Hogan,30,2636,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,159,39.8,0,1,52,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,5084802,AJ Wilson,84,2636,,,,,,1,16,16.0,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,5146987,Brandon Young Jr.,89,2636,,,,,,2,22,11.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,4702790,DJ Allen Jr.,15,2636,,,,,,1,22,22.0,0,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,4917054,David Amador II,0,2636,,,,,,5,47,9.4,0,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,5215185,Isaiah Butler-Tanner,86,2636,,,,,,1,12,12.0,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,5194309,Mekhi Anderson,14,2636,,,,,,3,15,5.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,4683417,Miles Campbell,81,2636,,,,,,1,21,21.0,0,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,4916987,TJ West,19,2636,,,,,,1,14,14.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,receiving,5223167,Will Henderson III,1,2636,,,,,,1,4,4.0,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,-103071, Team,,2636,2,-2,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,4918111,A'Marion Peterson,28,2636,12,51,4.3,2,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,5078422,Brandon High Jr.,10,2636,12,50,4.2,1,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,5296013,Mark Wiepert,18,2636,1,1,1.0,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,5194309,Mekhi Anderson,14,2636,1,1,1.0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,4775136,Owen McCown,2,2636,4,20,5.0,1,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,rushing,5223167,Will Henderson III,1,2636,15,102,6.8,1,34,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862811,2026,,UTSA Roadrunners,False,8,UTSA Roadrunners
+,,,,,defensive,5446649,Austin Herndon,44,2429,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5081077,Ayo Tifase,15,2429,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,4784594,CJ Clinkscales Jr.,12,2429,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5289618,Chase Usher,18,2429,,,,,,,,,,,,,,8,6,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,4921434,Collin Gill,0,2429,,,,,,,,,,,,,,5,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5147196,Curtis Simpson,9,2429,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5127000,D'Nas White,88,2429,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5210130,Devin Ancrum,95,2429,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5293899,Dy'Lon Womack,3,2429,,,,,,,,,,,,,,5,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5152266,Gavin Willis,13,2429,,,,,,,,,,,,,,12,7,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,4917092,Jamarrion Solomon,51,2429,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,4920194,Jameel Croft Jr.,1,2429,,,,,,,,,,,,,,9,9,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5293894,Jaylon Johnson,2,2429,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5446651,Jonathan Patterson,5,2429,,,,,,,,,,,,,,5,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5156065,Kadin Schmitz,19,2429,,,,,,,,,,,,,,8,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,fumbles,4801306,Conner Harrell,15,2429,,,,,,,,,,,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,fumbles,5446651,Jonathan Patterson,5,2429,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,fumbles,5148741,Khamani Alexander,5,2429,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,1,interceptions,4920194,Jameel Croft Jr.,1,2429,,,,,,,,,,,,,,,,,,,,,15,0,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,kickReturns,4879655,Henry Rutledge,21,2429,,,,,,,,,,,,,,,,,,,,,,,1,54,54.0,54,0,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,kicking,5293889,Aiden Bui,84,2429,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/2,50.0,48,4/4,7,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+23/36,239,6.6,2,0,passing,4801306,Conner Harrell,15,2429,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,58.3,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,puntReturns,5153730,Jaden Barnes,1,2429,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,21,10.5,21,0,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,punting,5293895,Ian Kelly,44,2429,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,125,41.7,1,1,54,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,5302734,Brody Dawyot,19,2429,,,,,,2,15,7.5,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,5228760,Derrick Eley,89,2429,,,,,,3,45,15.0,1,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,4879655,Henry Rutledge,21,2429,,,,,,4,79,19.8,0,31,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,5153730,Jaden Barnes,1,2429,,,,,,8,66,8.3,1,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,5156879,Jaylen Hampton,2,2429,,,,,,3,30,10.0,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,5148741,Khamani Alexander,5,2429,,,,,,1,4,4.0,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,receiving,4606685,Logan Mauldin,3,2429,,,,,,2,0,0.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,rushing,4801306,Conner Harrell,15,2429,12,34,2.8,0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,rushing,5228760,Derrick Eley,89,2429,1,1,1.0,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,rushing,4879655,Henry Rutledge,21,2429,22,121,5.5,0,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,rushing,5153730,Jaden Barnes,1,2429,1,5,5.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,rushing,5148741,Khamani Alexander,5,2429,7,55,7.9,1,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Charlotte 49ers,False,9,Charlotte 49ers
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5278403,Cayden Dees,58,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5219723,DJ Cicero,89,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,3,3,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5150834,Destyn Hill,2,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,14,7,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,4,1,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5091744,Garrett Mmahat,16,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,1,1,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5294296,Grayson McPherson,43,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,6,6,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,1,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,2,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,2,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,10,8,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5085391,LJ Green,22,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,6,3,1,2,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,1,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,6,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,0,0,0,0,1,0,1,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,4,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,fumbles,5294303,TJ Smith,3,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,kickReturns,4870635,Anthony Brown-Stephens,5,2655,,,,,,,,,,,,,,,,,,,,,,,1,16,16.0,16,0,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,2,126,63.0,95,1,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/2,50.0,27,5/5,8,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+28/36,284,7.9,1,1,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,69.7,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,160,53.3,0,1,55,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,5,49,9.8,0,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,2,8,4.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5203726,Cameron Roberts,87,2655,,,,,,2,20,10.0,1,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,6,51,8.5,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,1,9,9.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,1,37,37.0,0,37,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5218820,Johnnie Daniels,6,2655,,,,,,3,24,8.0,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,2,15,7.5,0,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,2,10,5.0,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,3,55,18.3,0,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,rushing,5141431,DJ Dugar,21,2655,2,3,1.5,0,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,rushing,5219709,Dagan Bruno,14,2655,2,3,1.5,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,4,30,7.5,0,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,13,99,7.6,2,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,rushing,4837391,Maurice Turner,0,2655,6,26,4.3,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,rushing,5291713,Trace Johnson,11,2655,7,22,3.1,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862813,2026,,Tulane Green Wave,True,9,Charlotte 49ers
+,,,,,defensive,4870635,Anthony Brown-Stephens,5,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,4429446,Armondous Cooley,92,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5278403,Cayden Dees,58,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,5,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,8,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5125849,Dorion Jackson,26,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,5,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,5,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5294289,Jason Arredondo,57,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5218820,Johnnie Daniels,6,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5210048,Josh Sims,6,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,5,4,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5085391,LJ Green,22,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,5,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,6,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5318334,Myrone Jean,20,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,7,5,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,fumbles,5389039,John Allen,38,2655,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,fumbles,5291713,Trace Johnson,11,2655,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,5,130,26.0,36,0,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,38,1/1,4,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+4/6,43,7.2,1,1,passing,5219709,Dagan Bruno,14,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,39.1,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+11/19,69,3.6,0,1,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,--,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,puntReturns,5219711,Seth Gale,28,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,6,6.0,6,0,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,punting,5296695,Brooks Moore,33,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,207,41.4,0,1,47,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,5,20,4.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,1,4,4.0,1,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,4,55,13.8,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,receiving,5239552,Gabe Lovorn,86,2655,,,,,,1,16,16.0,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,2,7,3.5,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,2,10,5.0,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,4870635,Anthony Brown-Stephens,5,2655,0,3,0.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,5257395,Cooper Helmke,35,2655,0,-3,0.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,5141431,DJ Dugar,21,2655,5,22,4.4,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,5219709,Dagan Bruno,14,2655,3,10,3.3,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,4,17,4.3,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,5389039,John Allen,38,2655,1,-10,-10.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,10,49,4.9,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,4837391,Maurice Turner,0,2655,8,25,3.1,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,rushing,5291713,Trace Johnson,11,2655,9,-21,-2.3,0,9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulane Green Wave,True,10,Tulsa Golden Hurricane
+,,,,,defensive,5147143,Aquavious Dunbar,21,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5092825,Arias Nash,10,202,,,,,,,,,,,,,,2,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5155505,Ashton Williams,5,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4710276,Caldra Williford,16,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4429028,Chris Thompson Jr.,6,202,,,,,,,,,,,,,,3,2,0,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5224041,Dailen Howard,88,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5150130,Dax Collins,9,202,,,,,,,,,,,,,,4,3,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5183808,Dedaunte Scott,12,202,,,,,,,,,,,,,,5,2,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4431131,Devin Hightower,24,202,,,,,,,,,,,,,,3,1,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5091837,Devin Robinson,2,202,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5257712,Hudson Ball,32,202,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4900577,JD Drew,3,202,,,,,,,,,,,,,,3,1,0,1,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5083637,Jayden Madkins,90,202,,,,,,,,,,,,,,1,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5084564,Jaylen George,11,202,,,,,,,,,,,,,,6,4,1.5,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5200102,Kadin Fossung,44,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5196927,Kyran Duhon,0,202,,,,,,,,,,,,,,1,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4871069,Micah Tease,8,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5222554,RJ McIntosh,20,202,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5200376,Reilarean Phillips,42,202,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5224053,Rylan Leathers,19,202,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5258019,Sam Stone,25,202,,,,,,,,,,,,,,4,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4920162,Seth Davis,23,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4683043,Thomas Davis,15,202,,,,,,,,,,,,,,5,2,1.5,1.5,0,2,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4837372,Ty Anderson,50,202,,,,,,,,,,,,,,2,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,4683139,Ty Williams,22,202,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5125741,Tyler Rich,58,202,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5152004,Tyson Williams,4,202,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5146966,Willie Goodwyn,23,202,,,,,,,,,,,,,,3,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5079744,Zach Williams,1,202,,,,,,,,,,,,,,4,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5151622,Zane Woodham,27,202,,,,,,,,,,,,,,6,3,1,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,1,interceptions,4900577,JD Drew,3,202,,,,,,,,,,,,,,,,,,,,,23,0,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,1,interceptions,4888129,NuNu Campbell,13,202,,,,,,,,,,,,,,,,,,,,,16,0,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,kicking,5085238,Marlon Hauck,18,202,,,,,,,,,,,,,,,,,,,,,,,,,,,,0/0,0.0,0,2/2,2,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,kicking,5326901,Owen Carey,10,202,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,26,5/5,8,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+26/33,338,10.2,4,0,passing,5224011,Baylor Hayes,10,202,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,--,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+0/1,0,0.0,0,0,passing,4565355,Dexter Williams II,5,202,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,--,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,puntReturns,4710860,Oran Singleton Jr.,2,202,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,13,13.0,13,0,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,punting,5163541,Max Tulen,29,202,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,49,24.5,0,1,40,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,5125823,DJ McKinney,4,202,,,,,,1,3,3.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,4685699,Damari Alston,6,202,,,,,,2,24,12.0,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,5157287,David Wells Jr.,1,202,,,,,,1,13,13.0,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,5229589,Javon Ross,9,202,,,,,,1,32,32.0,0,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,4429804,Jimmy Calloway,7,202,,,,,,5,55,11.0,1,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,5222570,Luke Tevis,86,202,,,,,,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,4710860,Oran Singleton Jr.,2,202,,,,,,13,177,13.6,3,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,4920162,Seth Davis,23,202,,,,,,1,17,17.0,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,receiving,5295930,Trequan Jones,3,202,,,,,,1,18,18.0,0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,-7692, Team,,202,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,5224011,Baylor Hayes,10,202,2,16,8.0,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,5125823,DJ McKinney,4,202,2,5,2.5,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,4685699,Damari Alston,6,202,14,52,3.7,1,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,4565355,Dexter Williams II,5,202,2,16,8.0,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,5121616,Grayson Tempest,19,202,1,2,2.0,0,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,5229589,Javon Ross,9,202,3,20,6.7,1,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,4429804,Jimmy Calloway,7,202,2,11,5.5,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,4920162,Seth Davis,23,202,4,45,11.3,1,31,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,4576218,Sevion Morrison,28,202,3,14,4.7,1,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,rushing,5295930,Trequan Jones,3,202,8,44,5.5,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862822,2026,,Tulsa Golden Hurricane,False,10,Tulsa Golden Hurricane
+,,,,,defensive,5082374,AJ Brown,7,242,,,,,,,,,,,,,,1,0,0,0,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5207847,Ahran Ogbor,18,242,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5151285,Aquantis Clemmons,57,242,,,,,,,,,,,,,,6,2,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5082673,Austin Harnetiaux,54,242,,,,,,,,,,,,,,9,6,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5149494,Bailey Fletcher,20,242,,,,,,,,,,,,,,0,0,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5269153,Braden Bays,94,242,,,,,,,,,,,,,,5,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5265453,Colin Leahey,8,242,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,4917087,Daveon Hook,0,242,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5296003,Dillan Botts,96,242,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5384740,Elijah Brown,35,242,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5079325,Jamir Benjamin,12,242,,,,,,,,,,,,,,5,5,0,1,1,0,1,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5296001,Jo Chavez,2,242,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5085343,Joseph Mutombo,8,242,,,,,,,,,,,,,,1,1,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5102179,Koa Akui,3,242,,,,,,,,,,,,,,8,7,0,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5147166,Kyren Condoll,10,242,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5258437,Luca Akirtava,92,242,,,,,,,,,,,,,,1,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,4879520,Matthew Aribisala,15,242,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5216906,Robert Rooks,98,242,,,,,,,,,,,,,,4,2,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5276942,Seth Clarke,56,242,,,,,,,,,,,,,,0,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,4912226,Stone Combs,33,242,,,,,,,,,,,,,,3,2,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5084041,Tariq May,13,242,,,,,,,,,,,,,,2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,fumbles,5145788,Gael Ochoa,4,242,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,fumbles,5207925,Tyvonn Byars,26,242,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,1,interceptions,5079325,Jamir Benjamin,12,242,,,,,,,,,,,,,,,,,,,,,62,1,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,1,interceptions,5102179,Koa Akui,3,242,,,,,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,kicking,5296697,Tommy Bauchiero,49,242,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,27,2/2,5,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+0/1,0,0.0,0,0,passing,-7187, Team,,242,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+5/13,32,2.5,1,0,passing,5145788,Gael Ochoa,4,242,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,punting,4917266,Charlie Durkin,29,242,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,126,42.0,0,0,45,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,receiving,4868249,Davis Lane,5,242,,,,,,1,5,5.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,receiving,4685291,Jacurri Brown,11,242,,,,,,1,4,4.0,0,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,receiving,5087069,Max Mosey,13,242,,,,,,3,23,7.7,1,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,rushing,5207930,D'Andre Hardeman Jr.,28,242,16,66,4.1,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,rushing,4868249,Davis Lane,5,242,6,34,5.7,0,21,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,rushing,5145788,Gael Ochoa,4,242,17,82,4.8,0,35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,rushing,4685291,Jacurri Brown,11,242,2,5,2.5,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,rushing,5087069,Max Mosey,13,242,2,5,2.5,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,rushing,5207925,Tyvonn Byars,26,242,8,32,4.0,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Rice Owls,False,11,Rice Owls
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,8,6,0,2,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4429446,Armondous Cooley,92,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5278403,Cayden Dees,58,2655,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,10,4,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5125849,Dorion Jackson,26,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,1,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5091744,Garrett Mmahat,16,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,4,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,5,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4918433,Jean Claude Joseph III,44,2655,,,,,,,,,,,,,,1,1,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,5,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,5,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,12,7,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,2,1,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,5294299,Warren Roberts Jr.,40,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,fumbles,5091817,Dickson Agu,2,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,2/2,100.0,41,2/2,8,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+0/1,0,0.0,0,0,passing,5219709,Dagan Bruno,14,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+19/38,190,5.0,1,2,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,puntReturns,5219711,Seth Gale,28,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,12,4.0,8,0,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,punting,5296695,Brooks Moore,33,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,93,46.5,0,1,48,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,3,29,9.7,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,1,24,24.0,1,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,5,44,8.8,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,5091744,Garrett Mmahat,16,2655,,,,,,1,6,6.0,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,2,17,8.5,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,2,24,12.0,0,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,1,12,12.0,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,4,34,8.5,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,rushing,5141431,DJ Dugar,21,2655,8,37,4.6,1,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,rushing,5219709,Dagan Bruno,14,2655,4,1,0.3,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,3,1,0.3,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,rushing,4837391,Maurice Turner,0,2655,15,90,6.0,0,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,rushing,5291713,Trace Johnson,11,2655,4,32,8.0,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862828,2026,,Tulane Green Wave,True,11,Rice Owls
+,,,,,defensive,4869240,Aaron Alexander,7,249,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,4685241,BJ Allen Jr.,16,249,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5300364,Brandon Jones,0,249,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5217698,Brayden Knox,42,249,,,,,,,,,,,,,,3,3,0,1,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5264837,Bryce Garza,14,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5178689,CJ Coombes,4,249,,,,,,,,,,,,,,7,7,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,4923291,Cameren Jenkins,9,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5092439,David Onuoha,10,249,,,,,,,,,,,,,,2,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,4603750,Davion Rhodes,91,249,,,,,,,,,,,,,,2,2,1,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5383039,Dylan Williams,44,249,,,,,,,,,,,,,,2,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5079292,Jaden Allen,19,249,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5159360,James Tyre,16,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,4870614,Justin Benton,15,249,,,,,,,,,,,,,,2,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5293670,Keshawn Davila,1,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5084394,Nolan Clark,58,249,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5383036,Peyton Taylor,24,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5295994,Terrell Washington,93,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5085723,Udoka Ezeani,6,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5383048,Wesley Hudson,88,249,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,4839483,Zakye Barker,3,249,,,,,,,,,,,,,,4,1,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,fumbles,-6952, Team,,249,,,,,,,,,,,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,fumbles,5218890,Chase Canada,5,249,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,fumbles,4911971,Jahiem White,1,249,,,,,,,,,,,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,1,interceptions,5383036,Peyton Taylor,24,249,,,,,,,,,,,,,,,,,,,,,27,0,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,kicking,5257313,Dominic De Freitas,90,249,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/1,100.0,23,3/3,6,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+8/16,124,7.8,0,1,passing,5175092,Chris Jimerson Jr.,12,249,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,30.6,North Texas Mean Green,False,12,North Texas Mean Green
+4/7,63,9.0,0,1,passing,5159360,James Tyre,16,249,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,33.7,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,punting,-6952, Team,,249,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,22,22.0,0,0,22,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,punting,5150777,Ian Ratliff,37,249,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,179,44.8,1,2,65,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,receiving,5149220,Baron Tipton,80,249,,,,,,1,38,38.0,0,38,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,receiving,5103852,Dalton Carnes,11,249,,,,,,2,32,16.0,0,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,receiving,4911971,Jahiem White,1,249,,,,,,3,44,14.7,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,receiving,4827049,Max Reese,7,249,,,,,,6,73,12.2,0,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,rushing,5238020,Brendon Haygood,29,249,17,103,6.1,2,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,rushing,5175092,Chris Jimerson Jr.,12,249,6,20,3.3,1,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,rushing,4911971,Jahiem White,1,249,28,148,5.3,0,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,rushing,5159360,James Tyre,16,249,8,31,3.9,0,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,North Texas Mean Green,False,12,North Texas Mean Green
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,5,3,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4429446,Armondous Cooley,92,2655,,,,,,,,,,,,,,1,1,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5278403,Cayden Dees,58,2655,,,,,,,,,,,,,,4,3,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,8,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4710019,Dalton Hughes,11,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,13,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,6,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5147842,Geordan Guidry,96,2655,,,,,,,,,,,,,,2,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5093012,Gerrod Henderson,10,2655,,,,,,,,,,,,,,3,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,4,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4918433,Jean Claude Joseph III,44,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5218820,Johnnie Daniels,6,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5279206,Jordyn Crites,90,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5210048,Josh Sims,6,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,9,9,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,11,7,2,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,3,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,2,1,0,0,2,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,fumbles,4871148,Jaylin Lucas,12,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,1,interceptions,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,1,interceptions,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,1,61,61.0,61,0,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,0/1,0.0,0,4/4,4,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+0/1,0,0.0,0,0,passing,5296695,Brooks Moore,33,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,--,Tulane Green Wave,True,12,North Texas Mean Green
+0/1,0,0.0,0,0,passing,5219709,Dagan Bruno,14,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,--,Tulane Green Wave,True,12,North Texas Mean Green
+17/21,283,13.5,4,1,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,82.3,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,puntReturns,5219711,Seth Gale,28,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,32,32.0,32,0,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,136,45.3,0,1,49,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,5203726,Cameron Roberts,87,2655,,,,,,4,81,20.3,2,36,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,2,44,22.0,1,37,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,5239552,Gabe Lovorn,86,2655,,,,,,1,5,5.0,0,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,5148838,Jamauri McClure,25,2655,,,,,,2,16,8.0,0,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,3,79,26.3,1,69,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,5218820,Johnnie Daniels,6,2655,,,,,,1,18,18.0,0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,2,4,2.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,2,36,18.0,0,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,-7689, Team,,2655,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,5219709,Dagan Bruno,14,2655,1,1,1.0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,5148838,Jamauri McClure,25,2655,1,3,3.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,5,46,9.2,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,9,28,3.1,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,4837391,Maurice Turner,0,2655,4,22,5.5,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,rushing,5291713,Trace Johnson,11,2655,6,14,2.3,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862835,2026,,Tulane Green Wave,True,12,North Texas Mean Green
+,,,,,defensive,4911975,Asani Redwood,11,58,,,,,,,,,,,,,,2,0,0,0.5,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5121711,Ayden Jackson,5,58,,,,,,,,,,,,,,6,5,0,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4685372,C.J. Hicks,1,58,,,,,,,,,,,,,,3,1,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5228113,Easton Bonnett,49,58,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5210230,Gavin Leach,40,58,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4870828,Grayson Howard,0,58,,,,,,,,,,,,,,6,3,1.5,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5219636,Israel Boyce,9,58,,,,,,,,,,,,,,6,4,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5179812,Jabari Smith,12,58,,,,,,,,,,,,,,4,3,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5151629,Jair Murphy,31,58,,,,,,,,,,,,,,4,3,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4950550,JeyQuan Smith,19,58,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5191042,Levi Smiley,18,58,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5301389,Major Dillard,77,58,,,,,,,,,,,,,,2,0,0.5,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5219163,Malcolm Ziglar,13,58,,,,,,,,,,,,,,2,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4878111,Marshon Oxley,45,58,,,,,,,,,,,,,,2,2,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5091781,Michael Williams II,4,58,,,,,,,,,,,,,,9,5,1,2.5,0,2,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5125467,Sam Robinson,7,58,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4899343,Tavin Ward,2,58,,,,,,,,,,,,,,3,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5147170,Teddy Foster,16,58,,,,,,,,,,,,,,6,4,1,1.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4901423,Terrell Jones,90,58,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,5079491,Zavier Hamilton,25,58,,,,,,,,,,,,,,4,3,0,0,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,fumbles,5228113,Easton Bonnett,49,58,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,fumbles,5146576,Joshua Porter,80,58,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,1,interceptions,5179812,Jabari Smith,12,58,,,,,,,,,,,,,,,,,,,,,42,0,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,1,interceptions,5079491,Zavier Hamilton,25,58,,,,,,,,,,,,,,,,,,,,,62,1,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,kickReturns,4870941,Cameron Seldon,0,58,,,,,,,,,,,,,,,,,,,,,,,1,23,23.0,23,0,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,kicking,5149075,Nico Gramatica,7,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,2/2,100.0,28,4/4,10,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+1/1,-1,-1.0,0,0,passing,4870941,Cameron Seldon,0,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,--,South Florida Bulls,False,13,South Florida Bulls
+0/1,0,0.0,0,0,passing,5146576,Joshua Porter,80,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,--,South Florida Bulls,False,13,South Florida Bulls
+23/35,216,6.2,0,0,passing,5079542,Luke Kromenhoek,17,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,44.1,South Florida Bulls,False,13,South Florida Bulls
+,,,,,puntReturns,5146576,Joshua Porter,80,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,33,11.0,13,0,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,punting,5257210,Luke Goater,39,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,136,34.0,0,3,45,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,receiving,5125521,Arhmad Branch,4,58,,,,,,1,-4,-4.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,receiving,4870941,Cameron Seldon,0,58,,,,,,4,40,10.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,receiving,5154559,Jason Collins Jr.,2,58,,,,,,5,25,5.0,0,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,receiving,5146576,Joshua Porter,80,58,,,,,,5,81,16.2,0,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,receiving,5079542,Luke Kromenhoek,17,58,,,,,,1,-1,-1.0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,receiving,4826505,Mudia Reuben,6,58,,,,,,8,74,9.3,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,rushing,-7376, Team,,58,2,-3,-1.5,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,rushing,5218443,Chase Garnett,22,58,3,11,3.7,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,rushing,5154559,Jason Collins Jr.,2,58,22,82,3.7,2,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,rushing,5079542,Luke Kromenhoek,17,58,8,1,0.1,1,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,South Florida Bulls,False,13,South Florida Bulls
+,,,,,defensive,4870635,Anthony Brown-Stephens,5,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5226524,Anthony Rogers,12,2655,,,,,,,,,,,,,,4,3,0,0,3,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,4429446,Armondous Cooley,92,2655,,,,,,,,,,,,,,3,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5219712,Carson Klein,31,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5278403,Cayden Dees,58,2655,,,,,,,,,,,,,,1,1,1,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5147226,Chase Green,27,2655,,,,,,,,,,,,,,9,8,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,4698572,Derrick Shepard Jr.,94,2655,,,,,,,,,,,,,,1,0,0,0.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5091817,Dickson Agu,2,2655,,,,,,,,,,,,,,12,4,0,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5334129,Dylan Brasher,28,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5147197,E'zaiah Shine,5,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,4710027,Ed Smith IV,45,2655,,,,,,,,,,,,,,3,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5093012,Gerrod Henderson,10,2655,,,,,,,,,,,,,,0,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,4920129,Jack Tchienchou,1,2655,,,,,,,,,,,,,,5,2,0,1,2,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5080925,Jah'rie Garner,48,2655,,,,,,,,,,,,,,3,0,0,1,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5294289,Jason Arredondo,57,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,4918433,Jean Claude Joseph III,44,2655,,,,,,,,,,,,,,0,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5294295,Josh Lewis,99,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5210048,Josh Sims,6,2655,,,,,,,,,,,,,,2,2,0,1,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5077965,Joshua Moore,30,2655,,,,,,,,,,,,,,6,5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,4808758,Kajuan Banks,13,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5121987,Kevin Adams III,7,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5078109,Macho Stevenson,21,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5085879,Makai Williams,42,2655,,,,,,,,,,,,,,8,5,1,3.5,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5209746,PaLanding Drammeh,98,2655,,,,,,,,,,,,,,1,1,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5209529,Reshad Sterling,51,2655,,,,,,,,,,,,,,1,0,0,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,2,2,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,defensive,5333435,Zach Dresch,47,2655,,,,,,,,,,,,,,1,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,fumbles,5219711,Seth Gale,28,2655,,,,,,,,,,,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,fumbles,5193661,Shaun Nicholas,0,2655,,,,,,,,,,,0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,kickReturns,5219723,DJ Cicero,89,2655,,,,,,,,,,,,,,,,,,,,,,,1,10,10.0,10,0,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,kickReturns,5294303,TJ Smith,3,2655,,,,,,,,,,,,,,,,,,,,,,,3,57,19.0,24,0,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,kicking,5257395,Cooper Helmke,35,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,1/4,25.0,39,3/3,6,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+21/36,236,6.6,2,2,passing,5291713,Trace Johnson,11,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,17.6,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,puntReturns,5334129,Dylan Brasher,28,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,1,1.0,1,0,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,puntReturns,5219711,Seth Gale,28,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,-4,-4.0,0,0,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,punting,5160460,William Hudlow,34,2655,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,150,50.0,0,0,61,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,4870635,Anthony Brown-Stephens,5,2655,,,,,,2,22,11.0,0,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5079686,Bredell Richardson,8,2655,,,,,,3,24,8.0,0,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5203726,Cameron Roberts,87,2655,,,,,,2,19,9.5,1,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5222239,Dawson Johnson,19,2655,,,,,,1,7,7.0,0,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5150834,Destyn Hill,2,2655,,,,,,3,47,15.7,1,24,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5199946,Gabe Daniels,85,2655,,,,,,1,2,2.0,0,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,4871148,Jaylin Lucas,12,2655,,,,,,4,64,16.0,0,60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5218820,Johnnie Daniels,6,2655,,,,,,1,1,1.0,0,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,4837391,Maurice Turner,0,2655,,,,,,1,15,15.0,0,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5215501,Oliver Mitchell Jr.,17,2655,,,,,,2,15,7.5,0,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,receiving,5079501,Zycarl Lewis Jr.,1,2655,,,,,,1,20,20.0,0,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,rushing,5219709,Dagan Bruno,14,2655,1,3,3.0,0,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,rushing,5150834,Destyn Hill,2,2655,0,10,0.0,0,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,rushing,4871148,Jaylin Lucas,12,2655,5,104,20.8,1,75,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,rushing,5218820,Johnnie Daniels,6,2655,10,34,3.4,0,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,rushing,4837391,Maurice Turner,0,2655,6,8,1.3,0,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
+,,,,,rushing,5291713,Trace Johnson,11,2655,9,-18,-2.0,0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,401862839,2026,,Tulane Green Wave,True,13,South Florida Bulls
