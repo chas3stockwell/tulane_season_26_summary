@@ -15,15 +15,19 @@ A data science look at Tulane's 2026 regular season. Tulane finished **6–6** (
 | 5. Angle 3: The Boom-or-Bust Offense | Yards/play vs. success rate, situational splits, pass/rush splits, drive outcomes from ESPN drives, and drive-level models linking early-down success, explosive plays and red-zone trips to points |
 | 6. Angle 4: Defensive Failure Modes | Third-down conversions allowed by distance and play type (logit), explosive plays allowed by down and play type (logit), opponent red-zone volume, opponent-strength checks |
 | 7. Roster Context & Next Modeling Steps | Talent composite, returning production, transfer portal balance, and ideas for follow-up models |
+| 8. Critique Follow-ups | Team-offense/QB EPA reconciliation and shift-share; special teams, penalties and field position; player-box totals and roster match; QB/expected-wins sensitivity; drive-points prediction with game-grouped cross-validation |
 
 ## Key findings
 
 - **Record vs. efficiency:** 6–6, outscored 338–262, 5–7 against the spread, **5–1 in one-score games**, and 5 of 6 losses by 10+ points.
 - **Expected wins:** about 5.2 from the closing spread, 6.0 from FPI, 4.8 from net EPA/play, and 4.2 from Pythagorean points. Six wins is above most of these but within normal variance (about a 40% chance of 6+ wins under the spread model).
 - **QB change:** after adjustment, Trace Johnson was about **+0.23 EPA/play** better than Kadin Semonza (p ≈ 0.08). His success-rate edge is clear (p ≈ 0.002), but his plays had more giveaways.
-- **Offense:** 48th in yards/play (6.04) but 126th in success rate (36.4%), 129th in early-down success, and 119th in red-zone EPA (−0.132). At the drive level, early-down success, explosive plays and red-zone trips each add points.
+- **Offense:** 48th in yards/play (6.04) but 126th in success rate (36.4%), 129th in early-down success, and 119th in red-zone EPA (−0.132). Whole-drive red-zone/explosive relationships are descriptive and post-treatment, not evidence that these events cause added points.
 - **Defense:** 131st in third-down success allowed (48.1%) and 117th in explosive plays allowed (13.6%). 65% of the explosive plays allowed were runs. Opponents ran 165 red-zone plays against Tulane, compared with 75 for Tulane's offense.
 - **Roster:** 76th in talent composite, 18% returning offensive production, and 20 transfers in vs. 26 out.
+- **Follow-up robustness:** the EPA/play shift from Weeks 1–6 to Weeks 7–13 was −0.005 (within-category component −0.015, play-mix component +0.010). The adjusted Johnson coefficient was +0.229 EPA/play (+0.212 with recorded score/time controls), but only 1 of 12 games had QB-attributed plays from both starters; estimates remain observational.
+- **Expected wins and drive prediction:** full-fit EPA expected wins were 4.81 vs 4.83 under leave-one-game-out predictions. A first-two-play drive model achieved 2.428 held-out MAE vs 2.620 for a starting-field-position-only baseline (277 drives, 12 held-out games); the point target is an ESPN-result proxy, not a causal model.
+- **Player-box coverage:** 98.6% of Tulane player-season rows matched the roster by athlete ID; the leading player's share was 64.9% of passing attempts, 28.9% of rushing attempts, and 23.5% of receptions among threshold-eligible players.
 
 ## Data
 
@@ -48,10 +52,12 @@ All data comes from the public [SportsDataverse](https://github.com/orgs/sportsd
 ### Definitions and data quirks
 
 - **Scrimmage play:** a rush or pass (sacks count as passes). **Success:** the cfbfastR definition. **Explosive:** a run of 10+ yards or a pass of 20+ yards.
+- **Garbage time:** the QB sensitivity flag is exactly `wp_before < 0.05 or wp_before > 0.95` (strict inequalities, using the play-by-play value as stored).
 - **Turnovers** come from the ESPN team box scores. The raw play-by-play `turnover` flag also marks turnovers on downs and missed field goals.
 - **Passers** come from `passer_resolved`, because `passer_player_name` is almost always empty.
 - **Drive outcomes** come from the ESPN drives table.
 - **Spread:** `tulane_spread` is from Tulane's point of view (negative means Tulane was favored).
+- See [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) for the grain, join keys, important columns, derived fields and quirks of every processed data file.
 
 ## Running the notebook
 
@@ -65,6 +71,7 @@ jupyter nbconvert --to notebook --execute --inplace tulane_2026_football_eda.ipy
 ```
 
 The notebook uses relative paths and reads the data files in this folder. It also works when launched from the parent folder or from a subfolder.
+The checked-in notebook is cleanly re-executed from a fresh kernel with sequential execution counts and no error outputs. The repository does not include `raw/`; the notebook therefore preserves and uses its saved spread-calibration fallback (σ = 13.35 points).
 
 ## Rebuilding the data
 
