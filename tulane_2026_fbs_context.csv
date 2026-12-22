@@ -1,0 +1,15 @@
+section,metric,tulane,fbs_median,rank,teams
+robustness,Net EPA/play,-0.0994,-0.0076,110,138
+robustness,"Net EPA/play, each team's worst game dropped",-0.0452,0.0361,102,138
+robustness,"Net EPA/play, garbage time dropped",-0.0856,-0.0043,101,138
+first_and_10,Run EPA/play,-0.2285,-0.0618,135,138
+first_and_10,Pass EPA/play,0.0388,0.0954,90,138
+first_and_10,Run success rate,0.2792,0.3898,136,138
+first_and_10,Pass success rate,0.4632,0.4642,72,138
+first_and_10,Run share of plays,0.531,0.5588,93,138
+quarter,Q1,-0.0761,0.0381,106,138
+quarter,Q2,-0.0113,0.071,100,138
+quarter,Q3,-0.0038,0.0353,85,138
+quarter,Q4,0.0745,0.007,33,138
+field_goals,Field goal %,0.6522,0.7687,116,138
+field_goals,Makes above expected (distance-adjusted),-1.5886,-0.0173,108,138

@@ -1,10 +1,13 @@
 import pandas as pd, numpy as np
-O='/workspace/tulane-2026-cfb'
+from pathlib import Path
+O=str(Path(__file__).resolve().parents[1])
 pd.set_option('display.width',250); pd.set_option('display.max_columns',40); pd.set_option('display.max_rows',200)
 tp=pd.read_parquet(f'{O}/tulane_2026_play_by_play.parquet')
 sch=pd.read_csv(f'{O}/tulane_2026_schedule_results.csv')
 w=sch.set_index('game_id').week
 scr=tp[tp.is_scrimmage & tp.EPA.notna()].copy(); scr['week']=scr.game_id.map(w)
+# Interceptions and fumbles lost (not the pbp `turnover` flag, which also marks downs and missed field goals)
+scr['giveaway']=((scr['int']==1)|scr.play_type.eq('Fumble Recovery (Opponent)')).astype(int)
 o=scr[scr.offense_play=='Tulane'].copy(); de=scr[scr.defense_play=='Tulane'].copy()
 # QB on dropbacks; for rushes use rusher when rusher is a QB
 qbs=['Kadin Semonza','Zeon Chriss','Trace Johnson','Dagan Bruno','Brooks Moore']
@@ -17,7 +20,7 @@ o['qb']=o.apply(who,axis=1)
 print(o.groupby(['qb','play_family']).size().unstack())
 def s(g):
     p=g[g.play_family=='pass']; r=g[g.play_family=='rush']
-    return pd.Series(dict(plays=len(g), epa=g.EPA.mean(), sr=g.success.mean(), dropbacks=len(p), pass_epa=p.EPA.mean(), pass_sr=p.success.mean(), qb_rush=len(r), qb_rush_epa=r.EPA.mean(), sacks=int((g.sack==1).sum()), turnovers=int(g.turnover.sum()), explosive=g.explosive.mean(), ypp=g.yards_gained.mean()))
+    return pd.Series(dict(plays=len(g), epa=g.EPA.mean(), sr=g.success.mean(), dropbacks=len(p), pass_epa=p.EPA.mean(), pass_sr=p.success.mean(), qb_rush=len(r), qb_rush_epa=r.EPA.mean(), sacks=int((g.sack==1).sum()), turnovers=int(g.giveaway.sum()), explosive=g.explosive.mean(), ypp=g.yards_gained.mean()))
 qs=o[o.qb.notna()].groupby('qb').apply(s, include_groups=False).sort_values('plays',ascending=False)
 print(qs.round(3).to_string())
 print(o[o.qb.notna()].groupby(['qb','week']).apply(s, include_groups=False).round(3).to_string())
@@ -25,7 +28,7 @@ print(o[o.qb.notna()].groupby(['qb','week']).apply(s, include_groups=False).roun
 o['era']=np.where(o.week<=6,'Wk1-6 (Semonza primary)','Wk7-13 (Johnson primary)')
 de['era']=np.where(de.week<=6,'Wk1-6 (Semonza primary)','Wk7-13 (Johnson primary)')
 def t(g):
-    return pd.Series(dict(plays=len(g),epa=g.EPA.mean(),sr=g.success.mean(),pass_rate=(g.play_family=='pass').mean(),pass_epa=g[g.play_family=='pass'].EPA.mean(),rush_epa=g[g.play_family=='rush'].EPA.mean(),explosive=g.explosive.mean(),to_rate=g.turnover.mean()))
+    return pd.Series(dict(plays=len(g),epa=g.EPA.mean(),sr=g.success.mean(),pass_rate=(g.play_family=='pass').mean(),pass_epa=g[g.play_family=='pass'].EPA.mean(),rush_epa=g[g.play_family=='rush'].EPA.mean(),explosive=g.explosive.mean(),to_rate=g.giveaway.mean()))
 print('OFF by era'); print(o.groupby('era').apply(t,include_groups=False).round(3).to_string())
 print('DEF by era'); print(de.groupby('era').apply(t,include_groups=False).round(3).to_string())
 qs.round(4).to_csv(f'{O}/tulane_2026_qb_splits.csv')
