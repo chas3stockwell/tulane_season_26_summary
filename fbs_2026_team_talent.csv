@@ -210,8 +210,8 @@ season,team_id,team,talent_composite,talent_rank,blue_chip_ratio,n_recruits
 2026,50,Florida A&M Rattlers,212.61609800067288,209,0.0,20
 2026,110242,West Florida Argonauts,211.57347409408976,210,0.0,12
 2026,2127,Charleston Southern Buccaneers,210.32596223408052,211,0.0,25
-2026,2630,UT Martin Skyhawks,209.89758442632464,212,0.0,17
 2026,322,Lafayette Leopards,209.89758442632464,212,0.0,14
+2026,2630,UT Martin Skyhawks,209.89758442632464,212,0.0,17
 2026,2197,Eastern Illinois Panthers,209.3089655161855,213,0.0,21
 2026,2803,Bryant Bulldogs,204.18470968769006,214,0.0,19
 2026,257,Richmond Spiders,200.56488130182242,215,0.0,23
@@ -258,56 +258,56 @@ season,team_id,team,talent_composite,talent_rank,blue_chip_ratio,n_recruits
 2026,2405,Monmouth Hawks,93.37370271138647,256,0.0,18
 2026,2413,Morehead State Eagles,82.40695046429747,257,0.0,6
 2026,2448,North Carolina A&T Aggies,78.75,258,0.0,10
-2026,2838,Tiffin Dragons,78.62858004378062,259,0.0,7
 2026,2118,Central Missouri Mules,78.62858004378062,259,0.0,6
+2026,2838,Tiffin Dragons,78.62858004378062,259,0.0,7
 2026,2450,Norfolk State Spartans,74.25,260,0.0,6
 2026,425,Northern State Wolves,69.89881670315052,261,0.0,5
 2026,2529,Sacred Heart Pioneers,69.64881670315052,262,0.0,9
-2026,2678,VMI Keydets,68.62370271138647,263,0.0,9
 2026,2619,Stony Brook Seawolves,68.62370271138647,263,0.0,9
+2026,2678,VMI Keydets,68.62370271138647,263,0.0,9
 2026,2395,Midwestern State Mustangs,65.25,264,0.0,2
 2026,2331,Lenoir-Rhyne Bears,65.25,264,0.0,8
-2026,2837,East Texas A&M Lions,58.5,265,0.0,8
-2026,2214,Emporia State Hornets,58.5,265,0.0,2
-2026,2025,Angelo State Rams,58.5,265,0.0,4
 2026,2643,The Citadel Bulldogs,58.5,265,0.0,7
+2026,2214,Emporia State Hornets,58.5,265,0.0,2
+2026,2837,East Texas A&M Lions,58.5,265,0.0,8
+2026,2025,Angelo State Rams,58.5,265,0.0,4
 2026,2658,Texas A&M-Kingsville Javelinas,58.5,265,0.0,2
 2026,2403,Missouri Southern State Lions,56.25,266,0.0,2
 2026,2316,Kentucky Wesleyan Panthers,53.817870065670924,267,0.0,3
 2026,2086,Butler Bulldogs,50.45780480834263,268,0.0,11
-2026,2444,Newberry Wolves,45.0,269,0.0,3
 2026,2560,Shorter Hawks,45.0,269,0.0,4
+2026,2444,Newberry Wolves,45.0,269,0.0,3
 2026,132,Bemidji State Beavers,43.5,270,0.0,2
-2026,2033,Arkansas Tech Wonder Boys,40.5,271,0.0,1
 2026,2336,Limestone Saints,40.5,271,0.0,1
 2026,2657,Tuskegee Golden Tigers,40.5,271,0.0,3
+2026,2033,Arkansas Tech Wonder Boys,40.5,271,0.0,1
 2026,351,Wingate Bulldogs,39.46643804815868,272,0.0,2
 2026,2166,Davidson Wildcats,36.25,273,0.0,8
-2026,2232,Fort Valley State Wildcats,33.75,274,0.0,2
-2026,2805,Clark Atlanta Panthers,33.75,274,0.0,1
-2026,80,Chicago Maroons,33.75,274,0.0,2
-2026,2559,Shippensburg Raiders,33.75,274,0.0,1
-2026,2940,Livingstone Blue Bears,33.75,274,0.0,2
-2026,2060,Bentley Falcons,33.75,274,0.0,1
 2026,11,Colorado Mesa Mavericks,33.75,274,0.0,1
 2026,122666,Barton Bulldogs,33.75,274,0.0,1
+2026,2805,Clark Atlanta Panthers,33.75,274,0.0,1
+2026,2559,Shippensburg Raiders,33.75,274,0.0,1
+2026,2232,Fort Valley State Wildcats,33.75,274,0.0,2
 2026,2888,Ouachita Baptist Tigers,33.75,274,0.0,2
+2026,2940,Livingstone Blue Bears,33.75,274,0.0,2
+2026,2060,Bentley Falcons,33.75,274,0.0,1
+2026,80,Chicago Maroons,33.75,274,0.0,2
+2026,2569,South Carolina State Bulldogs,24.750000000000004,275,0.0,14
 2026,2022,American International Yellow Jackets,24.750000000000004,275,0.0,2
+2026,2687,Washburn Ichabods,24.750000000000004,275,0.0,2
 2026,112335,Wheeling Cardinals,24.750000000000004,275,0.0,1
 2026,2115,Central Connecticut Blue Devils,24.750000000000004,275,0.0,2
-2026,2687,Washburn Ichabods,24.750000000000004,275,0.0,2
-2026,2569,South Carolina State Bulldogs,24.750000000000004,275,0.0,14
 2026,128,Northern Michigan Wildcats,18.75,276,0.0,7
 2026,2848,Western Oregon Wolves,13.750000000000002,277,0.0,1
 2026,2736,Winston-Salem State Rams,0.0,278,0.0,1
-2026,2673,Valdosta State Blazers,0.0,278,0.0,3
-2026,330,Virginia State Trojans,0.0,278,0.0,1
-2026,284,Stonehill Skyhawks,0.0,278,0.0,5
-2026,2587,Southwest Minnesota State Mustangs,0.0,278,0.0,1
 2026,2441,New Haven Chargers,0.0,278,0.0,1
+2026,2271,Henderson State Reddies,0.0,278,0.0,2
+2026,2673,Valdosta State Blazers,0.0,278,0.0,3
+2026,2396,Miles Golden Bears,0.0,278,0.0,1
+2026,2839,Tusculum Pioneers,0.0,278,0.0,1
+2026,330,Virginia State Trojans,0.0,278,0.0,1
 2026,75,North Park Vikings,0.0,278,0.0,1
 2026,223,West Chester Golden Rams,0.0,278,0.0,1
+2026,2587,Southwest Minnesota State Mustangs,0.0,278,0.0,1
 2026,196,Northeastern State RiverHawks,0.0,278,0.0,2
-2026,2839,Tusculum Pioneers,0.0,278,0.0,1
-2026,2396,Miles Golden Bears,0.0,278,0.0,1
-2026,2271,Henderson State Reddies,0.0,278,0.0,2
+2026,284,Stonehill Skyhawks,0.0,278,0.0,5
