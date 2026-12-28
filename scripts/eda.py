@@ -1,8 +1,16 @@
 import pandas as pd, numpy as np
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]; O=str(ROOT); R=str(ROOT/'raw')
+from data_helpers import RAW, ROOT, cutoff_game_ids
+
+O=str(ROOT); R=str(RAW)
 pd.set_option('display.width',250); pd.set_option('display.max_columns',40)
-d=pd.read_parquet(f'{R}/cfbfastR_cfb_pbp_play_by_play_2026.parquet')
+d=pd.read_parquet(f'{R}/cfbfastR_cfb_pbp_play_by_play_2026.parquet', columns=[
+    'game_id','home_team_division','away_team_division','home_team_id','away_team_id',
+    'home','away','rush','pass','EPA','yards_gained','success','turnover','yards_to_goal',
+    'down','sack','offense_play','defense_play',
+])
+cutoff_ids=cutoff_game_ids()
+d=d[d.game_id.isin(cutoff_ids)].copy()
 fbs_ids=set(d.loc[d.home_team_division=='fbs','home_team_id'])|set(d.loc[d.away_team_division=='fbs','away_team_id'])
 fbs=set(d.loc[d.home_team_id.isin(fbs_ids),'home'])|set(d.loc[d.away_team_id.isin(fbs_ids),'away'])
 d=d[(d.rush==1)|(d['pass']==1)].copy()

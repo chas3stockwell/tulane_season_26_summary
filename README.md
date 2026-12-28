@@ -1,6 +1,6 @@
 # Tulane Green Wave Football: 2026 Season Analysis
 
-A data science look at Tulane's 2026 regular season. Tulane finished **6–6** (4–4 in the American Conference), yet ranked **110th of 138 FBS teams in net EPA per play**. The analysis covers the 12 regular-season games. The New Mexico Bowl vs. Wyoming (Thu Dec 24, 2026, 1:30 PM CT) is not included yet.
+A data science look at Tulane's 2026 season through the New Mexico Bowl. Tulane finished **6–7** (4–4 in the American Conference), was outscored **372–288**, and went **5–8 ATS** and **5–2 in one-score games**. The analysis covers all 12 regular-season games plus the Dec 24, 2026 New Mexico Bowl loss to Wyoming (34–26).
 
 **Start here:** [`tulane_2026_football_eda.ipynb`](tulane_2026_football_eda.ipynb). It is already executed, so every table and chart shows up in GitHub's notebook viewer.
 
@@ -10,35 +10,31 @@ A data science look at Tulane's 2026 regular season. Tulane finished **6–6** (
 |---|---|
 | 1. Overview & Data Setup | Data inventory, metric definitions, and known data quirks |
 | 2. Season Trajectory | Game-by-game results, score margin vs. net EPA/play (r ≈ 0.90), one-score record, FBS efficiency map |
-| 3. Angle 1: Expected Wins vs. Actual 6–6 | Expected wins from closing spreads, ESPN FPI, net EPA/play and Pythagorean points; Poisson-binomial tail probabilities; win-probability paths and high-leverage WPA; turnover variance |
+| 3. Angle 1: Expected Wins vs. Actual 6–7 | Expected wins from closing spreads, ESPN FPI, net EPA/play and Pythagorean points; Poisson-binomial tail probabilities; win-probability paths and high-leverage WPA; turnover variance |
 | 4. Angle 2: Opponent-Adjusted QB Impact | Kadin Semonza vs. Trace Johnson: play-level EPA regressions and a success logit with opponent defense, down, distance, field position and play-type controls, game-clustered standard errors; whole-game permutation test; opponent-context check; efficiency vs. turnover tradeoff |
 | 5. Angle 3: The Boom-or-Bust Offense | Yards/play vs. success rate, situational splits, pass/rush splits, drive outcomes from ESPN drives, and drive-level models linking early-down success, explosive plays and red-zone trips to points |
 | 6. Angle 4: Defensive Failure Modes | Third-down conversions allowed by distance and play type (logit), explosive plays allowed by down and play type (logit), opponent red-zone volume, opponent-strength checks |
 | 7. Roster Context & Next Modeling Steps | Talent composite, returning production, transfer portal balance, and ideas for follow-up models |
 | 8. Critique Follow-ups | Team-offense/QB EPA reconciliation and shift-share; special teams, penalties and field position; player-box totals and roster match; QB/expected-wins sensitivity; drive-points prediction with game-grouped cross-validation |
-| 9. Angle 5: Tulane vs. All of FBS | First-and-10 play-calling, offense by quarter, comeback wins, field goals, ranking robustness, and a bowl projection |
+| 9. Angle 5: Tulane vs. All of FBS | First-and-10 play-calling, offense by quarter, comeback wins, field goals, ranking robustness, and the New Mexico Bowl result |
 
 ## Key findings
 
-- **Every win was a comeback:** Tulane's win probability fell to 25% or lower in all six wins. It is the only one of 89 FBS teams with 6+ wins for which that is true.
-- **First-and-10 runs:** −0.229 EPA/play, **135th of 138**, against +0.039 on first-and-10 passes. Tulane ran on 53% of first-and-10s.
-- **Fourth-quarter offense:** 33rd in EPA/play, after ranking 106th, 100th and 85th in the first three quarters.
-- **Record vs. efficiency:** 6–6, outscored 338–262, 5–7 against the spread, **5–1 in one-score games**, and 5 of 6 losses by 10+ points.
-- **Expected wins:** about 5.2 from the closing spread, 6.0 from FPI, 4.8 from net EPA/play, and 4.2 from Pythagorean points. Six wins is above most of these but within normal variance (about a 40% chance of 6+ wins under the spread model).
-- **QB change:** after adjustment, Trace Johnson was about **+0.23 EPA/play** better than Kadin Semonza (p ≈ 0.08), with a better success rate but more giveaways. With only 12 games the evidence is moderate: a whole-game permutation test gives p ≈ 0.04 for success rate and p ≈ 0.19 for EPA. The offense's overall EPA/play did not change, because runs by other players got worse.
-- **Offense:** 48th in yards/play (6.04) but 126th in success rate (36.4%), 129th in early-down success, and 119th in red-zone EPA (−0.132, on only 75 plays). The bigger red-zone issue was volume: 30 trips vs. 55 for opponents, with similar scoring rates (80% vs. 78%). Whole-drive red-zone/explosive relationships are descriptive and post-treatment, not evidence that these events cause added points.
-- **Defense:** 131st in third-down success allowed (48.1%) and 117th in explosive plays allowed (13.6%). 65% of the explosive plays allowed were runs. Opponents ran 165 red-zone plays against Tulane, compared with 75 for Tulane's offense.
-- **Field goals:** 15 of 23 (116th), about 1.6 makes below expectation for the distances.
-- **Ranking robustness:** the 110th-place net EPA ranking is 102nd after dropping every team's worst game and 101st without garbage time.
-- **Bowl projection (made Dec 21):** a coin flip, with Tulane at about 49% vs. Wyoming. It ignores transfers, opt-outs and injuries.
+- **Record vs. efficiency:** 6–7, outscored 372–288, **5–8 ATS**, **5–2 in one-score games**, and a −9 turnover margin (23 giveaways, 14 takeaways).
+- **Efficiency:** net EPA/play is **−0.089 (106th of 138 FBS teams)** in the refreshed FBS-vs-FBS build. That differs from the published Medium refresh's −0.091 (107th); see the data note below.
+- **Expected wins:** 5.60 from closing spreads (σ = 13.26 fitted on 943 completed games through Dec 24), 6.55 from ESPN FPI, 5.11 from net EPA/play, and 4.59 from Pythagorean points. FPI's recomputed value is 6.55 versus the published 6.56.
+- **QB change:** the opponent-adjusted Johnson-minus-Semonza estimate is **+0.244 EPA/play** (whole-week permutation p = 0.127); this is observational and not a causal QB effect.
+- **New Mexico Bowl:** pregame projection was Tulane −0.4 points (49% win probability); Tulane lost 26–34 as a +1.5 underdog and did not cover. Bowl offense averaged **+0.146 EPA/play**; defense allowed **+0.168 EPA/play**.
+- **FBS comparison:** 83rd in offense EPA/play (+0.012), 123rd in success rate (36.8%), 129th in early-down success (35.8%), and 106th in early-down EPA/play (−0.023). FBS-wide metrics use games completed by Dec 24.
+- **Ranking robustness:** net EPA is 98th after dropping every team's worst game and 105th without garbage time in this recomputation.
+- **Known limitation:** the opponent-adjusted ratings are full-season values and leak future information when used as earlier-game opponent context.
 - **Roster:** 76th in talent composite, 18% returning offensive production, and 20 transfers in vs. 26 out.
-- **Follow-up robustness:** the EPA/play shift from Weeks 1–6 to Weeks 7–13 was −0.005 (within-category component −0.015, play-mix component +0.010). The adjusted Johnson coefficient was +0.229 EPA/play (+0.212 with recorded score/time controls), but only 1 of 12 games had QB-attributed plays from both starters; estimates remain observational.
-- **Expected wins and drive prediction:** full-fit EPA expected wins were 4.81 vs 4.83 under leave-one-game-out predictions. A first-two-play drive model achieved 2.428 held-out MAE vs 2.620 for a starting-field-position-only baseline (277 drives, 12 held-out games); the point target is an ESPN-result proxy, not a causal model.
+- **Follow-up robustness:** the bowl is counted with the Weeks 7–13 Trace Johnson era. QB estimates remain observational; the notebook reports the exact sample and sensitivity analyses.
 - **Player-box coverage:** 98.6% of Tulane player-season rows matched the roster by athlete ID; the leading player's share was 64.9% of passing attempts, 28.9% of rushing attempts, and 23.5% of receptions among threshold-eligible players.
 
 ## Data
 
-All data comes from the public [SportsDataverse](https://github.com/orgs/sportsdataverse/repositories) release files (cfbfastR play-by-play and ESPN schedules, box scores, drives, betting lines and FPI). No API key is needed. The files were downloaded on Dec 21, 2026.
+All data comes from public [SportsDataverse](https://github.com/orgs/sportsdataverse/repositories) release files (cfbfastR play-by-play and ESPN schedules, box scores, drives, betting lines and FPI). No API key is needed. Raw files were downloaded on **Dec 28, 2026**; completed-game and FBS context coverage is cut off after **Dec 24, 2026**.
 
 | File | Description |
 |---|---|
@@ -80,18 +76,15 @@ jupyter lab tulane_2026_football_eda.ipynb
 jupyter nbconvert --to notebook --execute --inplace tulane_2026_football_eda.ipynb
 ```
 
-The notebook uses relative paths and reads the data files in this folder. It also works when launched from the parent folder or from a subfolder.
-The checked-in notebook is cleanly re-executed from a fresh kernel with sequential execution counts and no error outputs. The repository does not include `raw/`; the notebook therefore preserves and uses its saved spread-calibration fallback (σ = 13.35 points).
+The notebook locates the repository root relative to the working directory. Rebuild inputs are in ignored `raw/`; the notebook requires the schedule and betting parquet files to refit σ, and has no saved-calibration fallback.
 
 ## Rebuilding the data
 
-The raw SportsDataverse downloads live in `raw/`, which is excluded from the repo because of its size (about 125 MB). To download them and rebuild every processed file:
+The raw SportsDataverse downloads live in `raw/`, which is excluded from the repo because of its size (about 122 MB). To download them and rebuild every processed file:
 
 ```bash
 python scripts/download.py
 python scripts/build.py && python scripts/eda.py && python scripts/eda2.py && python scripts/eda3.py && python scripts/eda4.py
 ```
 
-The release files are updated over time, so a rebuild after the bowl can change the numbers.
-
-The notebook only needs `raw/` for one optional step: refitting the spread-to-win-probability scale on all 2026 games. Without `raw/`, it uses the saved calibration (σ = 13.35 points).
+All game-derived tables and rankings filter completed games through Dec 24, 2026. Opponent-adjusted ratings are full-season values and can leak future information when used for earlier-game opponent context.

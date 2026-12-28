@@ -1,15 +1,15 @@
 section,metric,tulane,fbs_median,rank,teams
-robustness,Net EPA/play,-0.0994,-0.0076,110,138
-robustness,"Net EPA/play, each team's worst game dropped",-0.0452,0.0361,102,138
-robustness,"Net EPA/play, garbage time dropped",-0.0856,-0.0043,101,138
-first_and_10,Run EPA/play,-0.2285,-0.0618,135,138
-first_and_10,Pass EPA/play,0.0388,0.0954,90,138
-first_and_10,Run success rate,0.2792,0.3898,136,138
-first_and_10,Pass success rate,0.4632,0.4642,72,138
-first_and_10,Run share of plays,0.531,0.5588,93,138
-quarter,Q1,-0.0761,0.0381,106,138
-quarter,Q2,-0.0113,0.071,100,138
-quarter,Q3,-0.0038,0.0353,85,138
-quarter,Q4,0.0745,0.007,33,138
-field_goals,Field goal %,0.6522,0.7687,116,138
-field_goals,Makes above expected (distance-adjusted),-1.5886,-0.0173,108,138
+robustness,Net EPA/play,-0.0891,-0.0066,106,138
+robustness,"Net EPA/play, each team's worst game dropped",-0.0384,0.0329,98,138
+robustness,"Net EPA/play, garbage time dropped",-0.1017,-0.0033,105,138
+first_and_10,Run EPA/play,-0.2111,-0.0652,132,138
+first_and_10,Pass EPA/play,0.0482,0.0893,87,138
+first_and_10,Run success rate,0.2727,0.3898,137,138
+first_and_10,Pass success rate,0.4575,0.4658,76,138
+first_and_10,Run share of plays,0.5189,0.5588,103,138
+quarter,Q1,-0.0405,0.0344,97,138
+quarter,Q2,-0.0238,0.0686,100,138
+quarter,Q3,-0.0081,0.0382,84,138
+quarter,Q4,0.1171,0.0017,14,138
+field_goals,Field goal %,0.6667,0.7727,109,138
+field_goals,Makes above expected (distance-adjusted),-1.3721,-0.015,102,138

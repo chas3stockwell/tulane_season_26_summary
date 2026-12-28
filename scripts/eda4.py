@@ -5,12 +5,19 @@ import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 from scipy import stats
+from data_helpers import RAW, cutoff_game_ids, completed_schedule
 
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "raw"
 TULANE, WYOMING = 2655, 2751
 
-d = pd.read_parquet(RAW / "cfbfastR_cfb_pbp_play_by_play_2026.parquet")
+d = pd.read_parquet(RAW / "cfbfastR_cfb_pbp_play_by_play_2026.parquet", columns=[
+    'game_id','home_team_division','away_team_division','home_team_id','away_team_id',
+    'home','away','rush','pass','EPA','yards_gained','success','turnover','yards_to_goal',
+    'down','distance','sack','offense_play','defense_play','wp_before','period','play_type',
+    'home_wp_before','away_wp_before',
+])
+cutoff_ids = cutoff_game_ids()
+d = d[d.game_id.isin(cutoff_ids)].copy()
 fbs_ids = set(d.loc[d.home_team_division == "fbs", "home_team_id"]) | set(d.loc[d.away_team_division == "fbs", "away_team_id"])
 fbs = set(d.loc[d.home_team_id.isin(fbs_ids), "home"]) | set(d.loc[d.away_team_id.isin(fbs_ids), "away"])
 c = d[((d.rush == 1) | (d["pass"] == 1)) & d.EPA.notna() & d.offense_play.isin(fbs) & d.defense_play.isin(fbs)].copy()
@@ -54,8 +61,7 @@ add("field_goals", "Makes above expected (distance-adjusted)", (fg.ok - fg.xp).g
 pd.DataFrame(rows).round(4).to_csv(ROOT / "tulane_2026_fbs_context.csv", index=False)
 
 # 5. Lowest in-game win probability in every win, for every FBS team
-s = pd.read_parquet(RAW / "espn_cfb_schedules_cfb_schedule_2026.parquet")
-s = s[s.home_score.notna() & (s.season_type == 2)].astype({"home_id": int, "away_id": int})
+s = completed_schedule().astype({"home_id": int, "away_id": int})
 s["margin"] = s.home_score - s.away_score
 res = pd.concat([s[["game_id", "home_id", "margin"]].rename(columns={"home_id": "team_id"}),
                  s[["game_id", "away_id", "margin"]].rename(columns={"away_id": "team_id"}).assign(margin=lambda x: -x.margin)])
@@ -69,13 +75,23 @@ cb = w.groupby("team_id").agg(wins=("low_wp", "size"), wins_from_25_or_lower=("l
 cb.insert(1, "team", cb.team_id.map(names.team))
 cb.round(4).to_csv(ROOT / "fbs_2026_comeback_wins.csv", index=False)
 
-# 6. Bowl projection: margin ~ adjusted-net-EPA gap + home field, fitted on 2026 FBS-vs-FBS games
-b = s[s.home_id.isin(names.index) & s.away_id.isin(names.index)].copy()
-b["gap"] = b.home_id.map(names.adj_net) - b.away_id.map(names.adj_net)
-b["hfa"] = (~b.neutral_site.astype(bool)).astype(int)
-m = smf.ols("margin ~ 0 + gap + hfa", b).fit()
-gap = names.adj_net[TULANE] - names.adj_net[WYOMING]
-mu, sd = m.params["gap"] * gap, np.sqrt(m.mse_resid)
-pd.DataFrame([{"team": "Tulane", "opponent": "Wyoming", "games_fitted": int(m.nobs), "points_per_epa_gap": m.params["gap"],
-               "home_field_points": m.params["hfa"], "rating_gap": gap, "projected_margin": mu, "margin_sd": sd,
-               "win_prob": stats.norm.cdf(mu / sd)}]).round(4).to_csv(ROOT / "tulane_2026_bowl_projection.csv", index=False)
+# 6. Score the pregame bowl projection against the completed New Mexico Bowl.
+bowl = pd.read_csv(ROOT / "tulane_2026_bowl_projection.csv")
+bowl_game = s[((s.home_id == TULANE) & (s.away_id == WYOMING)) |
+              ((s.home_id == WYOMING) & (s.away_id == TULANE))]
+if len(bowl_game) != 1:
+    raise ValueError(f"Expected one completed Tulane-Wyoming game by the cutoff; found {len(bowl_game)}")
+game = bowl_game.iloc[0]
+tulane_home = game.home_id == TULANE
+bowl["actual_score"] = game.home_score if tulane_home else game.away_score
+bowl["opponent_score"] = game.away_score if tulane_home else game.home_score
+bowl["actual_margin"] = bowl.actual_score - bowl.opponent_score
+bowl["actual_result"] = np.where(bowl.actual_margin > 0, "W", "L")
+schedule = pd.read_csv(ROOT / "tulane_2026_schedule_results.csv")
+result = schedule.loc[schedule.game_id == game.game_id].iloc[0]
+bowl["tulane_spread"] = result.tulane_spread
+bowl["ats_result"] = result.ats_result
+plays = d[(d.game_id == game.game_id) & ((d.rush == 1) | (d["pass"] == 1)) & d.EPA.notna()]
+bowl["offense_epa_per_play"] = plays.loc[plays.offense_play == "Tulane", "EPA"].mean()
+bowl["defense_epa_allowed_per_play"] = plays.loc[plays.defense_play == "Tulane", "EPA"].mean()
+bowl.to_csv(ROOT / "tulane_2026_bowl_projection.csv", index=False)

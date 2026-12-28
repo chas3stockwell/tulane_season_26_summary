@@ -1,2 +1,2 @@
-team,opponent,games_fitted,points_per_epa_gap,home_field_points,rating_gap,projected_margin,margin_sd,win_prob
-Tulane,Wyoming,775,57.4858,3.6093,-0.0067,-0.3851,13.4292,0.4886
+team,opponent,games_fitted,points_per_epa_gap,home_field_points,rating_gap,projected_margin,margin_sd,win_prob,actual_score,opponent_score,actual_margin,actual_result,tulane_spread,ats_result,offense_epa_per_play,defense_epa_allowed_per_play
+Tulane,Wyoming,775,57.4858,3.6093,-0.0067,-0.3851,13.4292,0.4886,26,34,-8,L,1.5,no cover,0.14559392553637734,0.16840243330104918
